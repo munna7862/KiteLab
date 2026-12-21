@@ -152,5 +152,5 @@ if __name__=='__main__':
     p.add_argument('--seed',type=int,default=1,help='Order of the training batches')
     args=p.parse_args()
     train(args.preset,args.steps,args.resume,read(args.dataset) if args.dataset else '',
-          'model' if args.replace_demo else 'practice')
+          'model' if args.replace_demo else 'practice',seed=args.seed)
 

@@ -1,10 +1,12 @@
 """Run with python test.py inside the lesson. Existing checkpoints and results are never changed."""
-import json, re, shutil, tempfile, threading
+import json, re, shutil, subprocess, sys, tempfile, threading, urllib.request
+from http.server import ThreadingHTTPServer
 from pathlib import Path
 import torch
 import data as rows_module
 import experiment, questions
-from evaluate import greedy, int8_model
+import serve
+from evaluate import greedy, int8_model, pack
 from model import ASSIST, prompt
 from score import answers, exact, grade, lenient
 from train import PRESETS, ROOT, collate, data, evaluate, load, read, train
@@ -15,13 +17,24 @@ def test_questions():
     fair=rows_module.variant('all',ROOT)
     row=next(r for r in final if r['type']=='two-facts')
     # The guards must fail when something is wrong, not only pass when it is right.
-    planted=lambda q:fair+json.dumps(dict(instruction=q,answer='x'))+'\n'
-    assert questions.leaks(planted(row['instruction']),final,[])==['question is in training: '+row['instruction']]
-    assert any('wording' in x for x in questions.leaks(planted('Lina has a red kite. Who owns the kite?'),final,[]))
-    assert questions.leaks(planted('Hugo has a red kite.'),[],questions.reserved('final'))==['reserved word is in training: Hugo']
+    def planted(q,**more):
+        return questions.leaks(fair+json.dumps(dict(instruction=q,answer='x',**more))+'\n',final,questions.reserved('final'))
+    assert planted('Maya has a blue boat. Who has the boat?')==[]
+    one,two,ask=questions.sentences(row)
+    for text in (row['instruction'],row['instruction'].replace(' ','  ',1),row['instruction'].rstrip('?'),row['instruction'].upper()):
+        assert 'question is in training: '+row['instruction'] in planted(text),text
+    # The same facts in another order, with another question, or in an earlier chat turn.
+    assert any('fact' in x for x in planted(f'{two} {one} {ask}'))
+    assert any('fact' in x for x in planted(one+' Say who has it.'))
+    assert any('fact' in x for x in planted('What color is it?',history=[[one,'x']]))
+    # A reserved wording with other words, before another sentence, or in an earlier chat turn.
+    assert any('wording' in x for x in planted("Adam has a navy kite. What is the color of Adam's kite?"))
+    assert any('wording' in x for x in planted('Maya has a blue boat. Who owns the boat? Tell me.'))
+    assert any('wording' in x for x in planted('What color is it?',history=[['Maya has a blue boat. Who owns the boat?','Maya.']]))
+    assert planted('Hugo sees a kite.')==['reserved word is in training: Hugo']
     with tempfile.TemporaryDirectory() as d:
         d=Path(d)
-        for f in ('dev.jsonl','final.jsonl','questions.lock.json','train.txt','train-v35.jsonl'):shutil.copyfile(ROOT/f,d/f)
+        for f in ('dev.jsonl','final.jsonl','questions.lock.json','train.txt','train-v35.jsonl','valid.jsonl'):shutil.copyfile(ROOT/f,d/f)
         text=(d/'final.jsonl').read_text(encoding='utf8')
         (d/'final.jsonl').write_text(text.replace('"red."','"blue."',1),encoding='utf8')
         assert 'final.jsonl changed after it was frozen' in questions.check(d)
@@ -54,6 +67,7 @@ def test_results():
     return name,final
 
 def test_included_models(name,final):
+    browser=json.loads(re.sub(r'^const checkpoints=|;\s*$','',(ROOT/'checkpoints.js').read_text(encoding='utf8')))
     splits=[set(read(ROOT/(key+'.jsonl')).splitlines()) for key in ('train','valid','test')]
     assert not (splits[0]&splits[1] or splits[0]&splits[2] or splits[1]&splits[2])
     for preset in PRESETS:
@@ -74,9 +88,31 @@ def test_included_models(name,final):
         rows=data(tok,read(ROOT/'test.jsonl'),True,net.context)
         meta=json.loads((ROOT/f'evaluation-{preset}.json').read_text(encoding='utf8'))
         assert abs(evaluate(net,rows)-meta['loss']['test'])<.001
+        old=[json.loads(s) for s in read(ROOT/'test.jsonl').splitlines()]
+        assert meta['testHits']==[sum(map(exact,[r['answer'] for r in old],answers(net,tok,old))),len(old)]
+        # The browser page must show these weights and these numbers.
+        assert browser[preset]==dict(info=meta,weights=json.loads(json.dumps(pack(net))))
         for seq,start in rows:
             assert seq[start]==ASSIST and not collate([(seq,start)])[1][0,:start].any()
         assert greedy(net,tok,'Maya has a red kite. Who has the kite?',True)=='Maya.'
+
+def test_server():
+    """Every file the page asks for is served, and nothing else is."""
+    page=(ROOT/'index.html').read_text(encoding='utf8')
+    wanted=re.findall(r'(?:src|href)="([^"]+)"',page)
+    assert 'results.js' in wanted
+    server=ThreadingHTTPServer(('127.0.0.1',0),serve.Handler)
+    server.address='127.0.0.1:'+str(server.server_port)
+    threading.Thread(target=server.serve_forever,daemon=True).start()
+    def status(path):
+        try:return urllib.request.urlopen(f'http://{server.address}/{path}',timeout=10).status
+        except urllib.error.HTTPError as e:return e.code
+    try:
+        assert all(status(f)==200 for f in ['']+wanted)
+        assert status('train.py')==status('../README.md')==404
+    finally:
+        server.shutdown()
+        server.server_close()
 
 def test_training():
     """Same seed, same weights, with or without a pause. A different seed differs."""
@@ -96,11 +132,18 @@ def test_training():
         # Resume must continue with the seed of the interrupted run, not the default.
         train(**options,slot='practice',resume=True)
         assert same(first,weights(d/'practice-learning.pt'))
+        # The command line must pass its options on.
+        lab=d/'v36'
+        lab.mkdir()
+        for f in ('train.py','model.py','train.jsonl','valid.jsonl','base-learning.pt'):shutil.copyfile(ROOT/f,lab/f)
+        subprocess.run([sys.executable,'-B',str(lab/'train.py'),'--steps','4','--seed','2'],check=True,timeout=100)
+        assert same(first,weights(lab/'practice-learning.pt'))
 
 if __name__=='__main__':
     test_questions()
     test_grader()
     name,final=test_results()
     test_included_models(name,final)
+    test_server()
     test_training()
-    print('PASS 36 questions, grader, published results, both presets and exact restart')
+    print('PASS 36 questions, grader, published results, both presets, server, seeds and exact restart')

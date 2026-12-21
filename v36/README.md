@@ -10,7 +10,7 @@ Open index.html, then try these prompts with the Learning preset.
 
 > Maya has a red kite. Who owns the kite?
 
-The model never saw "owns" in a question during training. Now try "Priya has a red kite. Who owns the kite?" and "Maya has a red kite. Who owns the boat?". The first uses a new name. The second has no answer in the story. Open Evaluate to see how often each kind of question works.
+The model never saw "owns" during training. Click New chat, then try "Priya has a red kite. Who owns the kite?". Click New chat again and try "Maya has a red kite. Who owns the boat?". The first uses a new name. The second has no answer in the story. New chat matters because up to three earlier turns are sent along with each question. Open Evaluate to see how often each kind of question works.
 
 ## Final results
 
@@ -38,12 +38,12 @@ The final questions were scored once, after every decision was made. Each cell i
 
 What changed with the **wordings** data:
 
-- Reworded questions improved the most, at both sizes. The new wordings in the final set were never used in training.
-- Questions about new objects improved too.
+- Reworded questions improved by 45 to 55 points at both sizes. The new wordings in the final set were never used in training.
+- Questions about new objects improved too, from 53% to 75% (Learning) and from 20% to 77% (Experimental).
 - New names, new colors and unanswerable questions stayed at 0%. The model still picks a word it knows, and it never says that it does not know.
-- With two facts it still often reports the wrong one.
+- Picking the right one of two facts did not clearly change. It fell from 47% to 38% (Learning) and rose from 32% to 43% (Experimental). With 20 questions and three runs, that can be chance.
 - The larger model did not beat the smaller one.
-- The two overall scores are equal, so the misses are wrong answers and not formatting slips.
+- The two overall scores are equal, so capitals and full stops are not the problem. The misses are wrong or garbled answers, such as "Otawa is the capital of Canada."
 
 ## Data experiments
 
@@ -79,7 +79,7 @@ unknown | Questions the story cannot answer, with the answer "unknown."
 What the experiments show:
 
 - **wordings** scored highest and is the variant behind the included models.
-- **words** did not teach copying. The model still got every new name and color wrong. It often picked a similar name from training, such as "Pavi." for Priya and "Oscar." for Omar. Several other question types got worse.
+- **words** did not teach copying. The model still got every new name and color wrong. It often answered with a similar name from training, such as "Oscar." for Omar, or invented a blend, such as "Pavi." for Priya. Several other question types got worse.
 - **two-facts** helped less than expected on its own question type, and the three runs differ widely.
 - **unknown** taught the model to say "unknown." too freely. It was right on about half of the unanswerable questions, but said it on 44% of the questions that had an answer.
 - **all** did not add the gains together. It even lost ground on familiar questions. A likely reason is that the same 1,400 updates now cover almost four times as many rows. This lesson did not test that.
@@ -88,11 +88,13 @@ Of the five data changes, only wordings did what was predicted. "all" was expect
 
 ## How the test stays fair
 
-- The questions, the grading rules and the [predictions](PREDICTIONS.md) were committed before any training run.
-- Dev and final use different facts, new words and new wordings. questions.py checks that no variant contains a test question, a reserved word or a reserved wording. The first question type is the one exception. It repeats training questions on purpose, to check memory.
+- The questions, the grading rules and the [predictions](PREDICTIONS.md) were committed before any V36 training run.
+- Dev and final use different stories, new words and new wordings. Both ask about the same eight capitals. questions.py checks that no variant contains a test question, a test fact about a person, a reserved word or a reserved wording. The first question type is the one exception. It repeats training questions on purpose, to check memory.
 - Every variant is trained with seeds 1, 2 and 3. A seed sets the order of the training batches. All runs start from the same V31 weights, so the spread does not cover different starting weights.
 - The included models are seed 1, chosen in advance, not the best run.
 - experiment.py refuses to score the final questions a second time.
+- The 40 familiar and follow-up questions in the final set come word for word from the V35 test, which V35 already answered correctly. They check that nothing was lost. They also add the same 22 points to every final overall score, so compare the scores with each other and not with 100%.
+- The control and wordings data never contain "unknown.", so their 0% on questions without an answer was certain in advance. Six of those 20 questions ask for a capital the model was never taught.
 
 An answer is correct only if it matches exactly. A second score ignores capital letters and the final full stop, to separate a wrong answer from a formatting slip.
 
@@ -107,7 +109,7 @@ Double-click index.html for the offline lab, or Start.cmd for the Python workben
 
 score.py grades a checkpoint on the dev questions. After a practice run in the workbench, try score.py practice-learning.pt.
 
-To repeat the experiments, run experiment.py dev. It trains 18 models, four at a time, and took about 7 minutes on the laptop used for this lesson. Results can differ slightly with another PyTorch version or processor.
+To repeat the published experiments, delete the runs folder if it exists and run experiment.py verify. It trains all 24 models again, four at a time, and compares every answer without changing the results. That took 14 minutes on the laptop used for this lesson and gave 0 different answers. Results can differ slightly with another PyTorch version or processor.
 
 ## Files
 
@@ -115,7 +117,7 @@ To repeat the experiments, run experiment.py dev. It trains 18 models, four at a
 - data.py builds the training variants. train-v35.jsonl is the control. train.jsonl is the data behind the included models.
 - score.py holds the grading rules.
 - experiment.py trains, scores and writes the tables on this page.
-- results-dev.json and results-final.json store every answer from every run. test.py recounts the tables from them.
+- results-dev.json and results-final.json store every answer from every run. test.py recounts the tables from them, and repeats the answers of the two included models.
 - model.py is unchanged from V35. train.py adds a seed option. evaluate.py exports the browser weights.
 - valid.jsonl and test.jsonl are the V35 splits, kept so losses can be compared.
 

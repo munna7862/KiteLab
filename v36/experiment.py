@@ -2,9 +2,11 @@
 
 python experiment.py dev       train all variants (Learning size) and score the dev questions
 python experiment.py final     pick the best variant, train both sizes, score the final questions ONCE
+python experiment.py verify    train every published run again and compare all answers, without changing any result
 python experiment.py report    rebuild the README tables and results.js from the saved results
 
-Finished runs are kept in runs/ and reused while the data and the code stay the same.
+Finished runs are kept in runs/ and reused while the data, the code and PyTorch stay the same.
+Delete runs/ first to make verify train everything from the beginning.
 """
 import hashlib, json, os, platform, shutil, sys
 from concurrent.futures import ProcessPoolExecutor, as_completed
@@ -23,7 +25,7 @@ WORKERS=max(1,min(4,(os.cpu_count() or 2)//2))
 def run_folder(name,preset,seed):
     # Hash text, not bytes, so Windows line endings make no difference.
     parts=[variant(name,ROOT),(ROOT/'valid.jsonl').read_text(encoding='utf8')]+[(ROOT/f).read_text(encoding='utf8') for f in ('train.py','model.py')]
-    digest=hashlib.sha256('\0'.join(parts+[str(STEPS)]).encode()+(ROOT/f'base-{preset}.pt').read_bytes()).hexdigest()[:10]
+    digest=hashlib.sha256('\0'.join(parts+[str(STEPS),torch.__version__]).encode()+(ROOT/f'base-{preset}.pt').read_bytes()).hexdigest()[:10]
     return ROOT/'runs'/f'{name}-{preset}-seed{seed}-{digest}'
 
 def job(name,preset,seed,question_set):
@@ -111,6 +113,7 @@ def report():
 
 def main(mode):
     if mode=='dev':
+        if (ROOT/'results-dev.json').exists():sys.exit('results-dev.json exists. Use verify to repeat it, or delete it to start a new experiment.')
         save('dev',run([(v,'learning',s) for v in VARIANTS for s in SEEDS],'dev'))
         print('Best variant on dev:',best(saved('dev')))
     elif mode=='final':
@@ -120,6 +123,17 @@ def main(mode):
         for p in PRESETS:
             for ext in ('.pt','.json'):shutil.copyfile(run_folder(name,p,SHIPPED_SEED)/f'model-{p}{ext}',ROOT/f'model-{p}{ext}')
         (ROOT/'train.jsonl').write_text(variant(name,ROOT),encoding='utf8')
+    elif mode=='verify':
+        different=0
+        for name in ('dev','final'):
+            old=saved(name)
+            new=run([(r['variant'],r['preset'],r['seed']) for r in old['runs']],name)
+            for a,b in zip(old['runs'],new['runs']):
+                n=sum(x!=y for x,y in zip(a['answers'],b['answers']))
+                different+=n
+                if n:print(f"{name} {a['variant']} {a['preset']} seed {a['seed']}: {n} answers differ")
+        print(f'{different} different answers')
+        sys.exit(bool(different))
     elif mode=='report':report()
     else:sys.exit(__doc__)
 

@@ -4,7 +4,8 @@ dev.jsonl and final.jsonl are frozen. questions.lock.json holds their fingerprin
 """
 import hashlib, json, re, sys
 from pathlib import Path
-from data import NAMES, COLORS, THINGS, PLACES, SCIENCE, UNKNOWN, VARIANTS, fact, facts, variant
+from data import (NAMES, COLORS, THINGS, PLACES, SCIENCE, MORE_NAMES, MORE_COLORS, UNKNOWN_COUNTRIES,
+    UNKNOWN, VARIANTS, fact, facts, variant)
 
 ROOT=Path(__file__).resolve().parent
 TYPES={
@@ -97,30 +98,51 @@ def fingerprint(rows):
     # Hash the parsed rows so Windows line endings make no difference.
     return hashlib.sha256(json.dumps(rows,sort_keys=True).encode()).hexdigest()
 
-def shape(text):
-    """The wording of a question: its last sentence with every known slot word blanked."""
-    slots=[('<name>',NAMES+sum((s['names'] for s in SETS.values()),[])),('<color>',COLORS+sum((s['colors'] for s in SETS.values()),[])),
-           ('<thing>',THINGS+sum((s['things'] for s in SETS.values()),[])),('<country>',list(PLACES)+sum((s['countries'] for s in SETS.values()),[]))]
-    text=re.split(r'(?<=\.) ',text)[-1]
-    for tag,words in slots:text=re.sub(r'\b('+'|'.join(words)+r')\b',tag,text)
-    return text.casefold()
+SLOTS=[('<name>',NAMES+MORE_NAMES+SETS['dev']['names']+SETS['final']['names']),
+       ('<color>',COLORS+MORE_COLORS+SETS['dev']['colors']+SETS['final']['colors']),
+       ('<thing>',THINGS+SETS['dev']['things']+SETS['final']['things']),
+       ('<country>',list(PLACES)+UNKNOWN_COUNTRIES+SETS['dev']['countries']+SETS['final']['countries'])]
+FACT=re.compile(r'\b(\w+) has an? (\w+) (\w+)\b')
 
-def leaks(training,tests,reserved):
+def tidy(text):
+    """Ignore capitals, extra spaces and the last punctuation mark."""
+    return ' '.join(text.split()).casefold().rstrip('.?! ')
+
+def texts(r):
+    return [q for q,_ in r.get('history',[])]+[r['instruction']]
+
+def key(r):
+    return json.dumps([tidy(t) for t in texts(r)])
+
+def shape(sentence):
+    """The wording of one sentence: every known name, color, object and country is blanked."""
+    for tag,words in SLOTS:sentence=re.sub(r'\b('+'|'.join(words)+r')\b',tag,sentence,flags=re.I)
+    return tidy(sentence)
+
+def sentences(r):
+    return [s for t in texts(r) for s in re.split(r'(?<=[.?!])\s+',t.strip())]
+
+def stated(r):
+    """The person, color and object facts in a row, in any order."""
+    return {tuple(w.casefold() for w in found) for t in texts(r) for found in FACT.findall(t)}
+
+def leaks(training,tests,reserved,recall=True):
     """Reasons why a training text is not fair to a list of test questions."""
     rows=[json.loads(s) for s in training.splitlines()]
-    key=lambda r:json.dumps([r.get('history',[]),r['instruction']])
     seen={key(r) for r in rows}
-    shapes={shape(r['instruction']) for r in rows}
+    shapes={shape(s) for r in rows for s in sentences(r)}
+    known=set().union(*(stated(r) for r in rows))
     words=set(re.findall(r'\w+',training.casefold()))
     found=[]
     for r in tests:
         if r['type']=='recall':
-            if key(r) not in seen:found.append('recall question is not in training: '+r['instruction'])
+            if recall and key(r) not in seen:found.append('recall question is not in training: '+r['instruction'])
             continue
         if key(r) in seen:found.append('question is in training: '+r['instruction'])
-        if r['type'].startswith('reworded') and shape(r['instruction']) in shapes:found.append('wording is in training: '+r['instruction'])
+        found+=['fact is in training: '+' '.join(f) for f in sorted(stated(r)&known)]
+        if r['type'].startswith('reworded') and shape(sentences(r)[-1]) in shapes:found.append('wording is in training: '+r['instruction'])
     found+=['reserved word is in training: '+w for w in reserved if w.casefold() in words]
-    return found
+    return list(dict.fromkeys(found))
 
 def reserved(name):
     s=SETS[name]
@@ -136,10 +158,11 @@ def check(folder=ROOT):
         problems+=[f'{w} is in the pretraining text' for w in reserved(name) if re.search(r'\b'+w.casefold()+r'\b',base)]
         for v in VARIANTS:problems+=[f'{name}/{v}: {x}' for x in leaks(variant(v,folder),rows,reserved(name))]
     dev,final=read('dev',folder),read('final',folder)
-    both={json.dumps([r.get('history',[]),r['instruction']]) for r in dev if r['type']!='recall'}
-    problems+=['question is in dev and final: '+r['instruction'] for r in final if json.dumps([r.get('history',[]),r['instruction']]) in both]
-    old={shape(r['instruction']) for r in dev if r['type'].startswith('reworded')}
-    problems+=['wording is in dev and final: '+r['instruction'] for r in final if r['type'].startswith('reworded') and shape(r['instruction']) in old]
+    # valid.jsonl only reports a loss during training, but it must not contain final questions either.
+    # It does share facts with dev, on purpose.
+    problems+=['final/valid: '+x for x in leaks((folder/'valid.jsonl').read_text(encoding='utf8'),final,reserved('final'),recall=False)]
+    as_text=''.join(json.dumps(r)+'\n' for r in dev if r['type']!='recall')
+    problems+=['final/dev: '+x for x in leaks(as_text,final,reserved('final'),recall=False)]
     return problems
 
 if __name__=='__main__':
