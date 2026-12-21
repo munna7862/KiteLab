@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KiteLab V28 · Rotating positions</title><link href="style.css" rel="stylesheet"></head>
+<body><main><header><span>◆ KiteLab &nbsp; / &nbsp; V28</span><span id="mode">Offline · CPU</span></header>
+<h1>Rotating positions</h1><p>RoPE encodes position by rotating query and key coordinates. RMSNorm and a gated SwiGLU network replace LayerNorm and GELU.</p>
+<div class="toolbar"><div class="tabs" id="presets"><button aria-pressed="true" data-size="learning">Learning</button><button data-size="experimental">Experimental</button></div><div class="tabs" id="tabs"><button data-tab="generate" aria-pressed="true">Generate</button><button data-tab="training">Train</button><button data-tab="inspect">Inspect</button><button data-tab="evaluate">Evaluate</button></div></div>
+<div class="stats" id="summary"></div><div id="notice" role="status"></div>
+<div id="generate">
+<article><section><div class="line"><h2 id="mainTitle">Continue the text</h2><div class="actions"><button id="clear" hidden>New chat</button><button id="reset">Reset</button></div></div>
+<div id="transcript"></div>
+<form id="form"><label for="input" id="what">Prompt</label><textarea id="input" rows="3" maxlength="3000" required></textarea>
+<div class="actions"><button class="primary" id="go">Generate</button><button type="button" id="stop" hidden>Stop</button><button type="button" id="follow" hidden>What color is it?</button></div></form>
+<div id="chips"></div><div class="note" id="length"></div></section>
+<section class="dark"><small>Generated text</small><div id="answer" aria-live="polite"></div><div id="time"></div><hr><small>Next token · Top predictions</small><div id="probs"></div></section></article>
+<section><h2>Decoding controls</h2>
+<div class="inputs"><label>Temperature <output id="temperatureOut"></output><input type="range" min="0" max="2" step=".05" value="0" id="temperature"></label>
+<label>Top-k <output id="kOut"></output><input type="range" min="0" max="60" value="12" id="k"></label>
+<label>Top-p <output id="pOut"></output><input type="range" min=".1" max="1" step=".05" value="1" id="p"></label>
+<label>Token limit <output id="limitOut"></output><input type="range" min="4" max="128" value="48" id="limit"></label></div>
+<div class="actions"><label><input type="checkbox" id="cache" checked> KV cache</label><label id="quantBox" hidden><input type="checkbox" id="quant"> PyTorch dynamic int8</label></div>
+<div id="systemBox" hidden><label for="system">System text · experimental</label><input id="system" placeholder="Optional context"><div class="note">System text adds context. Training did not teach a system instruction hierarchy.</div></div>
+<p class="note" id="engine"></p></section></div>
+<div id="training" hidden><article><section><h2>Loss over time</h2><div id="plot"></div><p class="note" id="runinfo"></p></section>
+<section><h2>Practice run</h2><div id="offline">For local PyTorch training, double-click <b>Start.cmd</b> in this version’s folder. The HTML file alone runs inference and shows the saved training curves.</div>
+<div id="live" hidden><label for="dataset">Optional local dataset</label><input type="file" id="dataset" accept=".txt,.jsonl"><div id="hint" class="note"></div>
+<label for="steps">Training updates</label><input type="number" min="1" max="5000" value="150" id="steps">
+<div class="actions"><button class="primary" id="train">Train</button><button id="pause">Pause</button><button id="resume">Resume</button></div><progress max="1" value="0" id="progress"></progress><div id="state"></div>
+<div class="actions"><button id="practice">Use saved practice model</button><button id="original">Use included model</button></div></div>
+<p class="note" id="origin"></p></section></article>
+<section><h2>Preset comparison</h2><div class="scroll"><table id="comparison"></table></div><p class="note">Timings cover one CPU training run per model. Generation and training speeds vary with hardware and other workloads.</p></section></div>
+<div id="inspect" hidden><section><h2>Token explorer</h2><input id="explore" aria-label="Text to tokenize" value="Maya has a red kite."><div id="pieces"></div><div id="vocab" class="note"></div></section>
+<section><div class="line"><h2>Attention at the last prompt position</h2><div class="actions"><select id="layer" aria-label="Layer"></select><select id="head" aria-label="Head"></select></div></div><div id="att"></div></section>
+<section><h2>Weight distribution</h2><select id="matrix" aria-label="Weight matrix"></select><div id="hist"></div><div id="dist"></div><p class="note">The inspector uses the compact browser export. Quantization can change close predictions.</p></section></div>
+<div id="evaluate" hidden><section><h2>Evaluation on separate splits</h2><div class="scroll"><table id="metrics"></table></div><p class="note" id="scope"></p></section>
+<section id="speedSection"><h2>Inference benchmark</h2><div id="speed"></div></section>
+<section><div class="line"><h2>Prediction samples</h2><select id="split" aria-label="Dataset"><option>test</option><option>train</option></select></div><div class="scroll"><table id="examples"></table></div></section></div>
+<footer>KiteLab · V28 · Trained from random initialization or an earlier local KiteLab checkpoint. No cloud calls.</footer>
+</main><script src="checkpoints.js"></script><script src="inference.js"></script><script>const V=28,initial="Nora has a";</script><script src="lab.js"></script></body></html>

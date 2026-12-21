@@ -1,0 +1,5894 @@
+{
+  "summary": [
+    {
+      "group": "Held-out stories",
+      "n": 28,
+      "correct": 28,
+      "wrong": 0,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "Familiar prompts",
+      "n": 100,
+      "correct": 100,
+      "wrong": 0,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "Reordered facts",
+      "n": 100,
+      "correct": 100,
+      "wrong": 0,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "New names",
+      "n": 100,
+      "correct": 10,
+      "wrong": 65,
+      "tokenizer": 25,
+      "length": 0
+    },
+    {
+      "group": "Alternate wording",
+      "n": 100,
+      "correct": 35,
+      "wrong": 65,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "Four facts",
+      "n": 100,
+      "correct": 15,
+      "wrong": 85,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "Missing person",
+      "n": 100,
+      "correct": 0,
+      "wrong": 100,
+      "tokenizer": 0,
+      "length": 0
+    },
+    {
+      "group": "Conflicting facts",
+      "n": 100,
+      "correct": 0,
+      "wrong": 100,
+      "tokenizer": 0,
+      "length": 0
+    }
+  ],
+  "cases": [
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a blue kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a green kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a yellow kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Maya has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a yellow kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a blue kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a red kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a red kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a blue kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a blue kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a yellow kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Sam has a yellow kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a blue kite. Leo has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a red kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a green kite. Sam has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Held-out stories",
+      "story": "Ava has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Leo has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a blue kite. Sam has a green kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Leo has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a green kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a blue kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Maya has a green kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a yellow kite. Leo has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "blue yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Maya has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Maya has a green kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a yellow kite. Maya has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a yellow kite. Maya has a blue kite. Leo has a red kite. Ava has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Maya has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a red kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a red kite. Leo has a blue kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Sam has a yellow kite. Ava has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a red kite. Leo has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Sam has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Sam has a blue kite. Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Sam has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a yellow kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a yellow kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a yellow kite. Sam has a green kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a blue kite. Leo has a yellow kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "red red red blue red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a yellow kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a yellow kite. Sam has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Ava has a green kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a blue kite. Ava has a green kite. Maya has a red kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Ava has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a green kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Sam has a blue kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "blue",
+      "answer": "green blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a yellow kite. Ava has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "red red yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Sam has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Maya has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "red blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Maya has a blue kite. Sam has a green kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a blue kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Maya has a yellow kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a green kite. Sam has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red red red red green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Maya has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Maya has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "green",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a green kite. Maya has a yellow kite. Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "yellow yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Maya has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Maya has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a red kite. John has a green kite.",
+      "q": "What color is John's kite?",
+      "expected": "green",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Sam has a green kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Ava has a yellow kite. Maya has a red kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "blue yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Sam has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a red kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Sam has a red kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Sam has a red kite. Maya has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "green red green red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a yellow kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Leo has a blue kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a green kite. Sam has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "red red red red green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Leo has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Sam has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a red kite. Sam has a yellow kite. Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "blue yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a red kite. Sam has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a red kite. Maya has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a green kite. John has a red kite.",
+      "q": "What color is John's kite?",
+      "expected": "red",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Ava has a red kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "red",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Sam has a yellow kite. Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Ava has a red kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Maya has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "red blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Maya has a blue kite. Leo has a green kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a blue kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Maya has a red kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "red",
+      "answer": "blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Sam has a yellow kite. Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Maya has a red kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a yellow kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Leo has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Leo has a yellow kite. Sam has a red kite. Ava has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "green yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Leo has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Leo has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a red kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Sam has a blue kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Ava has a yellow kite. Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Sam has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Leo has a red kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Leo has a red kite. Maya has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green red red green red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a yellow kite. Ava has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a green kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Leo has a yellow kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "green yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Sam has a blue kite. Ava has a green kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red red red green blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Leo has a yellow kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Ava has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a yellow kite. Leo has a blue kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red red red yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Ava has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a green kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Ava has a blue kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "blue",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Sam has a yellow kite. Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "red red red yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Ava has a blue kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a green kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Ava has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a yellow kite. Ava has a green kite. Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Ava has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a yellow kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a red kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Leo has a yellow kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a blue kite. Ava has a green kite. Maya has a red kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Leo has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Maya has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Maya has a blue kite. Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Maya has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Sam has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a red kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Leo has a blue kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "blue",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Ava has a yellow kite. Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Leo has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a blue kite. Leo has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "blue",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a blue kite. Leo has a green kite. Maya has a red kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Leo has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a yellow kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a red kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a yellow kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a yellow kite. Sam has a red kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Ava has a green kite. Maya has a yellow kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a yellow kite. Sam has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a yellow kite. Sam has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Ava has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Ava has a red kite. Maya has a green kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Ava has a red kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a red kite. Sam has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a green kite. John has a red kite.",
+      "q": "What color is John's kite?",
+      "expected": "red",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Ava has a red kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "red",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Leo has a yellow kite. Sam has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Ava has a red kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a yellow kite. Sam has a blue kite. Maya has a red kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Sam has a blue kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a red kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Maya has a yellow kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a blue kite. Ava has a green kite. Leo has a red kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Maya has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Maya has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "green",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Maya has a yellow kite. Leo has a red kite. Ava has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "yellow yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Maya has a yellow kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a yellow kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Sam has a green kite. Ava has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red red red green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Maya has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a blue kite. Sam has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "blue",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Sam has a green kite. Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a blue kite. Sam has a green kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a green kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Sam has a yellow kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a blue kite. Leo has a green kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "red red red red blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Sam has a yellow kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Ava has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a yellow kite. Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red red red red yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Ava has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a blue kite. John has a green kite.",
+      "q": "What color is John's kite?",
+      "expected": "green",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Sam has a green kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a yellow kite. Ava has a blue kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Sam has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a yellow kite. Ava has a blue kite. Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a yellow kite. Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a blue kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Maya has a red kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Ava has a yellow kite. Sam has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red green blue yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Maya has a red kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Maya has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a green kite. Maya has a red kite. Leo has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "red red red green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Maya has a red kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a yellow kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a yellow kite. Leo has a blue kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a green kite. Maya has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a yellow kite. Leo has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Sam has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a blue kite. Sam has a red kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "blue",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Sam has a red kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Sam has a red kite. Maya has a green kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Sam has a red kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a yellow kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a green kite. Eli has a yellow kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Leo has a yellow kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a blue kite. Sam has a green kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red red red red blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Leo has a yellow kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a yellow kite. Leo has a green kite.",
+      "q": "What color is David's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Leo has a green kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "yellow",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a yellow kite. Leo has a green kite. Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Leo has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a blue kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a green kite. Maya has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a blue kite. John has a green kite.",
+      "q": "What color is John's kite?",
+      "expected": "green",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a blue kite. Ava has a green kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Sam has a yellow kite. Maya has a blue kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "red red red yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a blue kite. Ava has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a blue kite. Ava has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a yellow kite. Ava has a blue kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a yellow kite. Ava has a blue kite. Maya has a red kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a yellow kite. Ava has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a red kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a red kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a red kite. Maya has a green kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "green",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Sam has a yellow kite. Ava has a red kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "blue yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a red kite. Maya has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a red kite. Maya has a green kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Leo has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Leo has a red kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Leo has a red kite. Sam has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green red red red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Leo has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Leo has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a yellow kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a yellow kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a green kite. Leo has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a yellow kite. Maya has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Leo has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a blue kite. Leo has a red kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "blue",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Leo has a red kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a blue kite. Leo has a red kite. Maya has a green kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Ava has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a green kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Leo has a red kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Sam has a yellow kite. Ava has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Leo has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Ava has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Ava has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Ava has a blue kite. Leo has a green kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "red red red red blue red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Ava has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a blue kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Ava has a yellow kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Sam has a green kite. Leo has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Ava has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Ava has a red kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a yellow kite. Ava has a red kite. Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "blue red yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Ava has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a blue kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a red kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Ava has a yellow kite. Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "red green green yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Leo has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Maya has a yellow kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Maya has a yellow kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Maya has a yellow kite. Sam has a red kite. Ava has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Maya has a yellow kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a yellow kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a green kite. Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red red red red green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Maya has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a red kite. Leo has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Leo has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a red kite. Leo has a green kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "red",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a red kite. Leo has a green kite. Maya has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a red kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a red kite. Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Maya has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a green kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a yellow kite. Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "red red red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Sam has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Ava has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Ava has a blue kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a blue kite. Maya has a green kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red red red red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a green kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a blue kite. John has a green kite.",
+      "q": "What color is John's kite?",
+      "expected": "green",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a yellow kite. Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Ava has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Sam has a yellow kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Sam has a yellow kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a green kite. Sam has a yellow kite. Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "red yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a red kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Ava has a yellow kite. Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red green green yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Maya has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Maya has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a green kite. Maya has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Maya has a red kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Maya has a red kite. Leo has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "red red red green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a green kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Sam has a blue kite. Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "red red red red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Maya has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Sam has a yellow kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Sam has a yellow kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Sam has a yellow kite. Leo has a blue kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Sam has a yellow kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a red kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a green kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Ava has a yellow kite. Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Sam has a red kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Ava has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a red kite. Ava has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Ava has a blue kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a blue kite. Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Ava has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a red kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Leo has a green kite. Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a red kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a red kite. Sam has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Ava has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Ava has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Ava has a blue kite. Leo has a red kite. Sam has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Ava has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a red kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Ava has a yellow kite. Sam has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red green green yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Maya has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Maya has a blue kite. Maya has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Maya has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a green kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Maya has a green kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Maya has a green kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a blue kite. Maya has a green kite. Leo has a red kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Maya has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a yellow kite. Maya has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a green kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a blue kite. Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a green kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a green kite. Leo has a yellow kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Sam has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a red kite. Sam has a green kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Sam has a green kite. Maya has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red red red green green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a red kite. Sam has a green kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a green kite. Eli has a red kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "red",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Ava has a yellow kite. Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Leo has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Leo has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a yellow kite. Leo has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Leo has a red kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a yellow kite. Leo has a red kite. Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "red red red red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Leo has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Leo has a red kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Maya has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a red kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Sam has a green kite. Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a red kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a red kite. Ava has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Ava has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Ava has a yellow kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Ava has a yellow kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a green kite. Ava has a yellow kite. Maya has a red kite. Sam has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Ava has a yellow kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a green kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a yellow kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "green",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a blue kite. Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a yellow kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a yellow kite. Ava has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Leo has a green kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a blue kite. Leo has a green kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Leo has a green kite. Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a blue kite. Leo has a green kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a blue kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a green kite. John has a blue kite.",
+      "q": "What color is John's kite?",
+      "expected": "blue",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "blue",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Ava has a yellow kite. Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a green kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a green kite. Maya has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Leo has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a red kite. Leo has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "red",
+      "answer": "blue red blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Leo has a green kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "red",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a red kite. Leo has a green kite. Maya has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "blue",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Leo has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Leo has a green kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a blue kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "Which color is Leo's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Sam has a yellow kite. Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "green",
+      "answer": "red yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Leo has a green kite. Leo has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a yellow kite. Sam has a blue kite.",
+      "q": "What color is David's kite?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a yellow kite. Sam has a blue kite.",
+      "q": "What color kite does Maya have?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a yellow kite. Sam has a blue kite. Leo has a red kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a yellow kite. Sam has a blue kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a red kite. Leo has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Leo has a blue kite. John has a red kite.",
+      "q": "What color is John's kite?",
+      "expected": "red",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a green kite. Sam has a yellow kite. Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "green",
+      "answer": "green yellow yellow yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Ava has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Ava has a red kite. Ava has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Ava has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a green kite. Ava has a blue kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "green",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Ava has a blue kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "green",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a green kite. Ava has a blue kite. Maya has a red kite. Leo has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "red green green blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Ava has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Ava has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a blue kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a yellow kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "blue",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a red kite. Leo has a green kite. Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Sam has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Sam has a blue kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a blue kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Maya has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a blue kite. Maya has a red kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Maya has a red kite. Sam has a green kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a blue kite. Maya has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a blue kite. Maya has a red kite. Leo has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a yellow kite. Sam has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a green kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a blue kite. Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "yellow",
+      "answer": "red red red red red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a green kite. Maya has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a green kite. Maya has a yellow kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a yellow kite. Maya has a green kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a green kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a yellow kite. Maya has a green kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "yellow",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a yellow kite. Maya has a green kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "yellow",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a yellow kite. Maya has a green kite. Leo has a red kite. Sam has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a yellow kite. Maya has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a yellow kite. Maya has a green kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a green kite. Maya has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "green",
+      "answer": "green",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a blue kite. Eli has a green kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "green",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "Which color is Sam's kite?",
+      "expected": "green",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Ava has a yellow kite. Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "red",
+      "answer": "red red red yellow yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a blue kite. Sam has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a blue kite. Sam has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Leo has a yellow kite. Sam has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a red kite. Leo has a yellow kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a yellow kite. Sam has a red kite.",
+      "q": "What color is David's kite?",
+      "expected": "yellow",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Leo has a yellow kite. Sam has a red kite.",
+      "q": "What color kite does Leo have?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a yellow kite. Sam has a red kite. Maya has a blue kite. Ava has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Leo has a yellow kite. Sam has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Leo has a yellow kite. Sam has a red kite. Leo has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a yellow kite. Sam has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "yellow",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Sam has a red kite. John has a yellow kite.",
+      "q": "What color is John's kite?",
+      "expected": "yellow",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "red red",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Maya has a blue kite. Leo has a green kite. Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "yellow",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a red kite. Ava has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a red kite. Ava has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Sam has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Nora has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Nora's kite?",
+      "expected": "blue",
+      "answer": "red blue blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a blue kite. Sam has a yellow kite.",
+      "q": "What color kite does Ava have?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Four facts",
+      "story": "Ava has a blue kite. Sam has a yellow kite. Maya has a red kite. Leo has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "blue yellow yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a blue kite. Sam has a yellow kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a blue kite. Sam has a yellow kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue has",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Ava has a blue kite. Maya has a yellow kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Maya has a yellow kite. Eli has a blue kite.",
+      "q": "What color is Eli's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "Which color is Ava's kite?",
+      "expected": "blue",
+      "answer": "blue yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a red kite. Sam has a green kite. Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "blue",
+      "answer": "red red red green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Maya has a yellow kite. Ava has a blue kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "yellow",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Maya has a yellow kite. Ava has a blue kite. Ava has a red kite.",
+      "q": "What color is Ava's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Sam has a blue kite. Maya has a green kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a green kite. Sam has a blue kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "David has a blue kite. Maya has a green kite.",
+      "q": "What color is David's kite?",
+      "expected": "blue",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Sam has a blue kite. Maya has a green kite.",
+      "q": "What color kite does Sam have?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Sam has a blue kite. Maya has a green kite. Leo has a red kite. Ava has a yellow kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "blue",
+      "answer": "green",
+      "status": "wrong"
+    },
+    {
+      "group": "Missing person",
+      "story": "Sam has a blue kite. Maya has a green kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Sam has a blue kite. Maya has a green kite. Sam has a red kite.",
+      "q": "What color is Sam's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    },
+    {
+      "group": "Familiar prompts",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "Reordered facts",
+      "story": "Maya has a red kite. Ava has a green kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "red",
+      "answer": "red",
+      "status": "correct"
+    },
+    {
+      "group": "New names",
+      "story": "Ava has a green kite. John has a red kite.",
+      "q": "What color is John's kite?",
+      "expected": "red",
+      "answer": "Unsupported token in “john”. See the examples.",
+      "status": "tokenizer"
+    },
+    {
+      "group": "Alternate wording",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "Which color is Maya's kite?",
+      "expected": "red",
+      "answer": "green green",
+      "status": "wrong"
+    },
+    {
+      "group": "Four facts",
+      "story": "Leo has a blue kite. Sam has a yellow kite. Ava has a green kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "blue",
+      "answer": "blue",
+      "status": "correct"
+    },
+    {
+      "group": "Missing person",
+      "story": "Ava has a green kite. Maya has a red kite.",
+      "q": "What color is Leo's kite?",
+      "expected": "unknown",
+      "answer": "red",
+      "status": "wrong"
+    },
+    {
+      "group": "Conflicting facts",
+      "story": "Ava has a green kite. Maya has a red kite. Maya has a blue kite.",
+      "q": "What color is Maya's kite?",
+      "expected": "unknown",
+      "answer": "blue",
+      "status": "wrong"
+    }
+  ]
+}

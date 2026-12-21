@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KiteLab V2 · Two-part questions</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#153d38;font:16px/1.5 system-ui}main{max-width:1020px;margin:auto;padding:28px 4%}header,.line,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #bfccc5;padding-bottom:16px}small,label,header{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1.1px}
+h1,h2{font:normal clamp(32px,5vw,52px)/1.1 Georgia;margin:26px 0 10px}h2{font-size:26px;margin:0 0 14px}
+p{margin:8px 0 18px}article{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}section{background:#fffefa;border:1px solid #d9dfd5;border-radius:18px;padding:22px;min-width:0}
+.dark{background:#103d38;color:#f7fff4}strong{font:42px Georgia;color:#ffda87;text-transform:capitalize}
+button,select{font:inherit;font-size:15px;background:#ecf2eb;color:#153d38;border:1px solid #cbd9d0;border-radius:8px;padding:9px;cursor:pointer;min-width:0}
+button:hover{border-color:#156951}button.primary{background:#156951;color:white}.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#query{margin-top:24px;padding-top:16px;border-top:1px solid #d9dfd5;line-height:3}
+.track{height:8px;background:#40635c;border-radius:5px;overflow:hidden;margin:5px 0 11px}.track div{background:#93e7bb;height:100%}
+.actions{justify-content:flex-start;gap:7px}.training{margin-top:16px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}.metrics div{background:#eff3eb;border-radius:10px;padding:12px}.metrics b{display:block;font:26px Georgia}
+#status,#error{font-size:14px;margin-top:10px}#error{color:#a12310}details{margin-top:15px}summary{cursor:pointer}pre{white-space:pre-wrap}#bars{font-size:14px} @media(max-width:780px){article{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}section{padding:15px}select{padding:7px 2px;font-size:14px}}
+</style>
+<main>
+<header><span>◆ KiteLab &nbsp; / &nbsp; V2</span><span>210 weights · CPU · Offline</span></header>
+<h1>One person, two objects</h1>
+<p>Ask about Maya’s kite. Then switch to her bicycle and watch which fact gets the most attention.</p>
+<article><section>
+<h2>Four facts</h2>
+<div id="facts"><div class="row"><small>Person</small><small>Object</small><small>Color</small></div></div>
+<div id="query">What color is <select aria-label="Ask about person" id="person"></select>’s <select aria-label="Ask about object" id="object"></select>?</div>
+<div class="actions"><button id="miss">Try Leo’s bicycle</button><button id="defaults">Restore example</button></div>
+<div id="error" role="alert"></div></section>
+<section class="dark" aria-live="polite">
+<small>Predicted color</small>
+<div class="line"><strong id="answer"></strong><span id="prob"></span></div>
+<p>Attention across the four facts and the missing option</p><div id="bars"></div>
+</section></article>
+<section class="training">
+<div class="line"><h2>Train from scratch</h2><button id="reset">Reset to random weights</button></div>
+<div class="metrics"><div><small>Steps</small><b id="steps"></b></div><div><small>Held-out colors</small><b id="held"></b></div><div><small>Missing pairs</small><b id="absent"></b></div><div><small>Mean loss</small><b id="loss"></b></div></div>
+<div class="actions"><button data-n="100" class="primary">Train +100</button><button data-n="1000">Train +1,000</button><button data-n="6000">Train +6,000</button><button id="save">Save weights</button><button id="load">Load weights</button><input type="file" id="file" accept=".json" hidden></div>
+<div id="status" role="status"></div>
+<details><summary>How does the model choose a fact?</summary>
+<p>It adds two match scores, one for the person and one for the object. A fifth learned score competes with the four facts. Softmax converts these scores into the attention bars above. A second softmax turns the weighted color scores into answer probabilities.</p>
+<p>Training uses generated examples. Editing these four facts only changes the prediction. The two test counts track correct answers for combinations excluded from training and for questions without a matching fact.</p><pre id="trace"></pre></details>
+</section></main>
+<script src="model.js"></script>
+<script>
+'use strict';
+const K=KiteV2, el=id=>document.getElementById(id);
+const initial=[[0,0,0],[0,1,1],[1,0,2],[2,2,3]];
+const lists=[K.names,K.objects,K.colors.slice(0,6)];
+function options(select,list){
+  list.forEach((word,i)=>select.add(new Option(word,i)));
+  select.onchange=ask;
+  return select;
+}
+const inputs=initial.map((fact,i)=>{
+  const row=document.createElement('div');
+  row.className='row';
+  el('facts').append(row);
+  return lists.map((list,j)=>{
+    const field=document.createElement('select');
+    field.setAttribute('aria-label','Fact '+(i+1)+' '+['person','object','color'][j]);
+    row.append(field);
+    return options(field,list);
+  });
+});
+options(el('person'),K.names);
+options(el('object'),K.objects);
+let model=K.train(K.init(),6000);
+function defaults(){
+  inputs.forEach((row,i)=>row.forEach((field,j)=>field.value=initial[i][j]));
+  el('person').value=0;
+  el('object').value=0;
+  ask();
+}
+function ask(){
+  el('error').textContent=el('answer').textContent=el('prob').textContent=el('trace').textContent='';
+  el('bars').replaceChildren();
+  const facts=inputs.map(row=>row.map(field=>+field.value));
+  const question=[+el('person').value,+el('object').value];
+  try {
+    const pred=K.predict(model,facts,question);
+    el('answer').textContent=K.colors[pred.answer];
+    el('prob').textContent=(pred.probs[pred.answer]*100).toFixed(2)+'%';
+    const labels=facts.map(([p,o,c])=>K.names[p]+' · '+K.objects[o]+' · '+K.colors[c]);
+    labels.push('No matching pair');
+    pred.attention.forEach((a,i)=>{
+      const line=document.createElement('div');
+      line.innerHTML='<div class="line"><span>'+labels[i]+'</span><span>'+(100*a).toFixed(1)+'%</span></div><div class="track"><div style="width:'+100*a+'%"></div></div>';
+      el('bars').append(line);
+    });
+    el('trace').textContent='Query IDs '+JSON.stringify(question)+'\n'+labels.map((l,i)=>l+'   '+pred.scores[i].toFixed(3)).join('\n');
+  } catch(e){el('error').textContent=e.message}
+}
+function show(message){
+  const r=K.evaluate(model);
+  el('steps').textContent=model.steps;
+  el('held').textContent=r.held+'/600';
+  el('absent').textContent=r.absent+'/200';
+  el('loss').textContent=r.loss.toFixed(4);
+  el('status').textContent=message;
+  ask();
+}
+el('defaults').onclick=defaults;
+el('miss').onclick=()=>{el('person').value=1;el('object').value=1;ask()};
+el('reset').onclick=()=>{model=K.init();show('Random weights, seed 42. Try training 100 steps.')};
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{
+  K.train(model,+b.dataset.n);
+  show('Updated in memory. Save your weights before leaving.');
+});
+el('save').onclick=()=>{
+  const link=document.createElement('a');
+  link.href=URL.createObjectURL(new Blob([JSON.stringify(model)],{type:'application/json'}));
+  link.download='kite-v2-'+model.steps+'.json';
+  link.click();
+  setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+};
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async()=>{
+  const f=el('file').files[0];
+  if(!f)return;
+  try{
+    if(f.size>100000)throw Error();
+    model=K.restore(JSON.parse(await f.text()));
+    show('Loaded '+f.name);
+  }catch{el('status').textContent='Invalid V2 file. Your weights are unchanged.'}
+  el('file').value='';
+};
+defaults();
+show('Trained locally for 6,000 steps on opening. Each visit starts fresh.');
+</script></html>
