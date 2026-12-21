@@ -1,0 +1,263 @@
+{
+  "config": {
+    "width": 32,
+    "depth": 2,
+    "context": 96,
+    "vocab": 40,
+    "modern": false
+  },
+  "tokenizer": {
+    "chars": [
+      "\n",
+      " ",
+      ".",
+      "A",
+      "D",
+      "E",
+      "J",
+      "L",
+      "M",
+      "N",
+      "S",
+      "a",
+      "b",
+      "c",
+      "d",
+      "e",
+      "f",
+      "g",
+      "h",
+      "i",
+      "k",
+      "l",
+      "m",
+      "n",
+      "o",
+      "p",
+      "r",
+      "s",
+      "t",
+      "u",
+      "v",
+      "w",
+      "y"
+    ]
+  },
+  "step": 220,
+  "steps": 220,
+  "chat": false,
+  "seconds": 1.242212799959816,
+  "tokens": 62094,
+  "history": [
+    [
+      0,
+      null,
+      3.6906162198288124
+    ],
+    [
+      22,
+      2.10578989982605,
+      2.070416602451631
+    ],
+    [
+      44,
+      1.1575194597244263,
+      1.1730668063590668
+    ],
+    [
+      66,
+      0.7693874835968018,
+      0.7422445525891502
+    ],
+    [
+      88,
+      0.4975932240486145,
+      0.5074883838705662
+    ],
+    [
+      110,
+      0.4005481004714966,
+      0.41379153493322623
+    ],
+    [
+      132,
+      0.3472980856895447,
+      0.34432641870154235
+    ],
+    [
+      154,
+      0.3152691125869751,
+      0.3211053318608332
+    ],
+    [
+      176,
+      0.33662888407707214,
+      0.30949246720587537
+    ],
+    [
+      198,
+      0.284146249294281,
+      0.30743409360847995
+    ],
+    [
+      220,
+      0.2947019636631012,
+      0.30065356473097854
+    ]
+  ],
+  "parameters": 30528,
+  "version": 26,
+  "preset": "learning",
+  "loss": {
+    "train": 0.2958406379578132,
+    "valid": 0.30065356473097854,
+    "test": 0.3055404987248376
+  },
+  "perplexity": 1.3573584552875873,
+  "examples": [
+    [
+      "train",
+      "Noor has a",
+      "Noor has a green bicycle.",
+      "Noor has a yellow book."
+    ],
+    [
+      "train",
+      "Maya has a",
+      "Maya has a purple kite.",
+      "Maya has a yellow book."
+    ],
+    [
+      "train",
+      "David has a",
+      "David has a blue book.",
+      "David has a yellow book."
+    ],
+    [
+      "train",
+      "Ava has a",
+      "Ava has a green kite.",
+      "Ava has a yellow book."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a blue ball.",
+      "John has a yellow book."
+    ],
+    [
+      "train",
+      "David has an",
+      "David has an orange ball.",
+      "David has an orange boat."
+    ],
+    [
+      "train",
+      "Maya has a",
+      "Maya has a blue ball.",
+      "Maya has a yellow book."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a yellow ball.",
+      "John has a yellow book."
+    ],
+    [
+      "train",
+      "Lina has a",
+      "Lina has a blue bicycle.",
+      "Lina has a yellow book."
+    ],
+    [
+      "train",
+      "Eli has a",
+      "Eli has a yellow boat.",
+      "Eli has a yellow book."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a purple ball.",
+      "John has a yellow book."
+    ],
+    [
+      "train",
+      "Ava has an",
+      "Ava has an orange book.",
+      "Ava has an orange book."
+    ],
+    [
+      "test",
+      "Leo has a",
+      "Leo has a green kite.",
+      "Leo has a yellow book."
+    ],
+    [
+      "test",
+      "Noor has an",
+      "Noor has an orange kite.",
+      "Noor has an orange book."
+    ],
+    [
+      "test",
+      "Maya has an",
+      "Maya has an orange book.",
+      "Maya has an orange book."
+    ],
+    [
+      "test",
+      "Nora has a",
+      "Nora has a yellow scarf.",
+      "Nora has a yellow book."
+    ],
+    [
+      "test",
+      "Ava has a",
+      "Ava has a green ball.",
+      "Ava has a yellow book."
+    ],
+    [
+      "test",
+      "Eli has a",
+      "Eli has a blue scarf.",
+      "Eli has a yellow book."
+    ],
+    [
+      "test",
+      "Sam has a",
+      "Sam has a blue boat.",
+      "Sam has a yellow book."
+    ],
+    [
+      "test",
+      "Maya has a",
+      "Maya has a blue bicycle.",
+      "Maya has a yellow book."
+    ],
+    [
+      "test",
+      "Noor has a",
+      "Noor has a green boat.",
+      "Noor has a yellow book."
+    ],
+    [
+      "test",
+      "Lina has a",
+      "Lina has a yellow kite.",
+      "Lina has a yellow book."
+    ],
+    [
+      "test",
+      "David has a",
+      "David has a purple book.",
+      "David has a yellow book."
+    ],
+    [
+      "test",
+      "Eli has a",
+      "Eli has a red book.",
+      "Eli has a yellow book."
+    ]
+  ]
+}

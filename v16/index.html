@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KiteLab V16 · Benchmark</title><style>*{box-sizing:border-box}body{background:#f4f4ed;color:#143e39;margin:0;font:15px/1.55 system-ui,sans-serif}main{margin:auto;max-width:1080px;padding:24px 4% 60px}header,.line,.actions{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:9px}header,small,th,label{font:600 12px/1.5 monospace;text-transform:uppercase;letter-spacing:1px}header{border-bottom:1px solid #c4d2c7;padding-bottom:17px}h1,h2,strong{font:normal clamp(34px,5vw,52px)/1.13 Georgia;margin:24px 0 10px}h2{font-size:25px;margin:0 0 10px}p{margin:6px 0 16px}article{display:grid;grid-template-columns:1.12fr 1fr;gap:15px}section{min-width:0;padding:21px;background:#fffefa;border:1px solid #d5dfd4;border-radius:16px;margin:14px 0 0}.dark{background:#123f39;color:#edfff7}strong{font-size:34px;color:#ffda87;display:block;margin:10px 0 16px}input,button,select,textarea{font:inherit;color:inherit;border:1px solid #c2d6cb;border-radius:8px;max-width:100%;padding:8px 11px;background:#edf4ec}textarea,input{background:white;display:block;width:100%;margin:5px 0 10px}textarea{resize:vertical}button,select,summary{cursor:pointer}button{font-size:14px}.primary{background:#16634f;color:white}.actions{justify-content:flex-start}table{width:100%;border-collapse:collapse}td,th{text-align:left;border-bottom:1px solid #dfebdf;padding:8px}th{color:#32675c}tr.active{background:#e3f4e8}tbody tr[data-g]{cursor:pointer}tbody tr[data-g]:hover{background:#ecf4eb}.scroll{overflow:auto}.meter{height:7px;border-radius:4px;background:#d1e3d8;overflow:hidden;min-width:65px}.meter div{height:100%;background:#22855d}.dark .meter{margin:5px 0 10px;background:#376458}.dark .meter div{background:#93e9bc}details{margin-top:12px}.note,details{font-size:14px;overflow-wrap:anywhere}#error{color:#ac391c}#chat div{padding:9px;background:#e7f2e9;margin:5px 0;border-radius:8px}#chat .user{background:#fbebc9;margin-left:10%}#chat{max-height:230px;overflow:auto}code{overflow-wrap:anywhere}#trace{white-space:pre-wrap;overflow-wrap:anywhere}a{color:#176654}.stats{display:flex;gap:8px;flex-wrap:wrap}.stats div{flex:1;min-width:110px;background:#eef3eb;padding:11px;border-radius:8px}.stats b{font:24px Georgia;display:block}[hidden]{display:none!important}@media(max-width:740px){article{display:block}section{padding:14px}td,th{padding:7px 5px}table{font-size:13px}}</style>
+<main><header><span>◆ KiteLab / V16</span><span>JavaScript · V15 checkpoint</span></header><h1>Where does V15 break?</h1><p>728 trials across eight groups. Select a group to inspect the exact prompt, prediction and expected answer. The 28 held-out prompts cover all 14 reserved stories.</p>
+<section><div class="scroll"><table><thead><tr><th>Test</th><th>Correct</th><th>Wrong</th><th>Tokenizer</th><th>Too long</th><th>Accuracy</th></tr></thead><tbody id="grid"></tbody></table></div>
+<p class="note">Familiar and reordered examples can overlap training. Some transformed prompts repeat. Missing or contradictory evidence requires “unknown” by design. V15 never trained on this policy.</p></section>
+<section><div class="line"><h2 id="title"></h2><select id="mode" aria-label="Filter by result"><option value="">All outcomes</option><option>wrong</option><option>tokenizer</option><option>correct</option></select></div><div id="prompt"></div><p id="result"></p><div class="actions"><button id="prev">Previous</button><button id="next">Next trial</button><span id="counter"></span></div></section></main>
+<script src="results.js"></script><script>
+const el=id=>document.getElementById(id);let group=3,i=0;
+function render(step=0){
+ const g=report.summary[group].group;
+ const items=report.cases.filter(e=>e.group===g&&(!el('mode').value||e.status===el('mode').value));
+ i=items.length?(i+step+items.length)%items.length:0;
+ const e=items[i];
+ el('title').textContent=g;
+ el('prompt').textContent=e?e.story+' '+e.q:'No matching trials';
+ el('result').textContent=e?'Expected '+e.expected+' · V15 returned '+e.answer+' · '+e.status:'';
+ el('counter').textContent=e?(i+1)+' / '+items.length:'';
+ [...el('grid').children].forEach((row,j)=>row.className=group===j?'active':'');
+}
+report.summary.forEach((g,j)=>{
+ const tr=document.createElement('tr');tr.dataset.g=j;
+ tr.innerHTML='<td><button>'+g.group+'</button></td><td>'+g.correct+'/'+g.n+'</td><td>'+g.wrong+'</td><td>'+g.tokenizer+'</td><td>'+g.length+'</td><td>'+Math.round(g.correct/g.n*100)+'%<div class="meter"><div style="width:'+100*g.correct/g.n+'%"></div></div></td>';
+ tr.onclick=()=>{group=j;i=0;el('mode').value='';render()};
+ el('grid').append(tr);
+});
+el('mode').onchange=()=>{i=0;render()};el('prev').onclick=()=>render(-1);el('next').onclick=()=>render(1);render();
+</script></html>

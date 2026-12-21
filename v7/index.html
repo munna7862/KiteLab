@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KiteLab V7 · One token at a time</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f4ed;color:#153d38;font:16px/1.5 system-ui}main{max-width:1020px;margin:auto;padding:28px 4%}header,.line,.actions{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+header{border-bottom:1px solid #bfccc5;padding-bottom:16px}small,label,header{font:bold 12px monospace;text-transform:uppercase;letter-spacing:1.1px}
+h1,h2{font:normal clamp(32px,5vw,52px)/1.1 Georgia;margin:26px 0 10px}h2{font-size:26px;margin:0 0 14px}
+p{margin:8px 0 18px}article{display:grid;grid-template-columns:1.15fr 1fr;gap:16px}section{background:#fffefa;border:1px solid #d9dfd5;border-radius:18px;padding:22px;min-width:0}
+.dark{background:#103d38;color:#f7fff4}strong{font:42px Georgia;color:#ffda87;text-transform:capitalize}
+button,select{font:inherit;font-size:15px;background:#ecf2eb;color:#153d38;border:1px solid #cbd9d0;border-radius:8px;padding:9px;cursor:pointer;min-width:0}
+button:hover{border-color:#156951}button.primary{background:#156951;color:white}.row{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:8px 0}
+#query{margin-top:24px;padding-top:16px;border-top:1px solid #d9dfd5;line-height:3}
+.track{height:8px;background:#40635c;border-radius:5px;overflow:hidden;margin:5px 0 11px}.track div{background:#93e7bb;height:100%}
+.actions{justify-content:flex-start;gap:7px}.training{margin-top:16px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:16px 0}.metrics div{background:#eff3eb;border-radius:10px;padding:12px}.metrics b{display:block;font:26px Georgia}
+#status,#error{font-size:14px;margin-top:10px}#error{color:#a12310}details{margin-top:15px}summary{cursor:pointer}pre{white-space:pre-wrap}#bars{font-size:14px} @media(max-width:780px){article{grid-template-columns:1fr}.metrics{grid-template-columns:1fr 1fr}section{padding:15px}select{padding:7px 2px;font-size:14px}}
+
+section+section:not(.dark),#generation,#look{margin-top:16px}
+[hidden]{display:none!important}strong{text-transform:none;font-size:clamp(30px,4vw,40px)}
+textarea,input[type=text]{width:100%;border:1px solid #becfc7;border-radius:9px;padding:10px;font:inherit;background:#f6f8f5;color:inherit;margin-bottom:10px}
+textarea{line-height:1.65;resize:vertical}#gate,#explain{font:14px/1.6 system-ui}#gate{color:#b1e8cf}
+#sentence{font:30px Georgia;margin:12px 0}#tokens{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px}#tokens span{background:#e0f3e7;padding:7px;border-radius:5px;font:13px monospace}
+.grids{display:flex;flex-wrap:wrap;gap:18px}.metrics{grid-template-columns:repeat(auto-fit,minmax(128px,1fr))}pre{line-height:1.8;overflow-wrap:anywhere}
+table{flex:1;font-size:clamp(10px,1.4vw,13px);text-align:center;max-width:520px}th,td{padding:6px 2px}caption{text-align:left;font-weight:600}
+@media(max-width:500px){table{font-size:10px}th,td{padding:5px 0}#query select{max-width:100%}}
+</style><main>
+<header><span>◆ KiteLab &nbsp; / &nbsp; V7</span><span>Seed 42 · CPU · Offline</span></header>
+<h1>One token at a time</h1><p>Follow a retrieved answer through a causal decoder. Each new word depends on the tokens already generated.</p><article><section>
+<h2>Four facts</h2>
+<div id="input"></div>
+<div id="error" role="alert"></div></section>
+<section class="dark" aria-live="polite"><small>Retrieved answer</small>
+<div><strong id="answer"></strong></div>
+<p>Match probability per fact</p><div id="bars"></div>
+<div id="gate"></div></section></article>
+<section id="generation" hidden><div class="line"><h2>Generated text</h2><button id="next">Next token</button></div>
+<div id="sentence"></div><div id="tokens"></div><p id="explain"></p></section>
+<section id="look" hidden><h2 id="heading"></h2><div id="trace"></div></section>
+<section class="training">
+<div class="line"><h2>Train from scratch</h2><button id="reset">Reset to random weights</button></div>
+<div class="metrics" id="metrics"></div>
+<div class="actions"><button data-n="100" class="primary">Train +100</button><button data-n="1000">Train +1,000</button><button data-n="6000">Train +6,000</button><button id="save">Save weights</button><button id="load">Load weights</button><input type="file" id="file" accept=".json" hidden></div>
+<div id="status" role="status"></div>
+<details><summary>What do the scores measure?</summary>
+<p>Lookup measures exact answer sets on 1,000 synthetic questions. Each category has 200 examples. Loss covers the four match decisions and the output field. The remaining tests, where shown, measure sentence encoding and generation separately.</p><div id="breakdown"></div>
+<p>Edits change the prompt only. Training uses generated data. Save your run before leaving this page.</p></details>
+</section></main>
+<script src="retrieval.js"></script>
+<script src="network.js"></script>
+<script src="model.js"></script>
+<script>
+const V=7,K=KiteV7;
+const el=id=>document.getElementById(id);
+const start=[[0,0,0],[0,1,1],[1,0,2],[2,0,0]];
+const pct=v=>(100*v).toFixed(1)+'%';
+const describe=([a,b,c])=>K.names[a]+' · '+K.objects[b]+' · '+K.colors[c];
+let model=K.init(),generated,count;
+const quiz=['Who has a red kite?','What color is Maya’s bicycle?','Who has an orange ball?'];
+if(V===3){
+  const select=(id,list,label)=>'<select id="'+id+'" aria-label="'+label+'">'+list.map((v,i)=>'<option value="'+i+'">'+v+'</option>').join('')+'</select>';
+  el('input').innerHTML=start.map((f,i)=>'<div class="row">'+[K.names,K.objects,K.colors].map((list,j)=>select('f'+i+j,list,'Fact '+(i+1)+' '+['person','object','color'][j])).join('')+'</div>').join('')+
+    '<div id="query">'+select('mode',['What color is','Who has'],'Question type')+' '+select('person',K.names,'Name')+'<span id="suffix">’s</span>'+select('color',K.colors,'Color')+' '+select('object',K.objects,'Object')+'?</div><button id="defaults">Restore example</button>';
+  el('defaults').onclick=()=>{
+    start.forEach((f,i)=>f.forEach((v,j)=>el('f'+i+j).value=v));
+    el('mode').value=1;
+    for(const id of ['object','person','color'])el(id).value=0;
+    ask();
+  };
+  el('input').onchange=ask;
+}else{
+  el('input').innerHTML='<textarea id="story" aria-label="Four sentences" rows="4" spellcheck="false"></textarea><label for="question">Question</label><input id="question" type="text"><div class="actions"><button id="ask" class="primary">Ask</button><button id="cycle">Next question</button><button id="defaults">Restore</button></div><details><summary>Words and sentence forms</summary><p>'+[K.names,K.objects,K.colors].map(list=>list.join(', ')).join('<br>')+'</p>Maya has a red kite.<br>Who has a red kite?<br>What color is Maya’s kite?</details>';
+  el('defaults').onclick=()=>{
+    el('story').value='Maya has a red kite.\nMaya has a blue bicycle.\nLeo has a green kite.\nSam has a red kite.';
+    el('question').value=quiz[0];ask();
+  };
+  el('cycle').onclick=()=>{el('question').value=quiz[(quiz.indexOf(el('question').value)+1)%3];ask()};
+  el('ask').onclick=ask;
+  el('input').oninput=ask;
+}
+function renderTokens(){
+  const data=generated.tokens.slice(0,count);
+  el('sentence').textContent=data.filter(t=>t!=='<end>').join(' ').replace(/ ([.:])/g,'$1');
+  el('tokens').replaceChildren();
+  data.forEach((word,i)=>{
+    const chip=document.createElement('span');
+    chip.textContent=word+' '+pct(generated.confidence[i]);
+    el('tokens').append(chip);
+  });
+  el('next').textContent=count===generated.tokens.length?'Replay':'Next token';
+  el('explain').textContent='Greedy decoding starts from four answer slots and a start token. Each chip shows the probability of the selected token.';
+}
+el('next').onclick=()=>{count=count===generated.tokens.length?1:count+1;renderTokens()};
+function inspect(r){
+  el('look').hidden=false;
+  el('heading').textContent=V===4?'Tokens and IDs':'Self-attention in the first fact';
+  const t=el('trace');
+  t.replaceChildren();
+  if(V===4){
+    const p=document.createElement('p');
+    p.textContent=K.tokenize(el('question').value).join('  ·  ')+'  →  ['+r.question.join(', ')+']';
+    t.append(p);
+  }else{
+    const p=document.createElement('p');
+    p.textContent='Read across a row to see which words that position attends to. The model reads the owner at “has”, the color at “a” and the object at the period.';
+    t.append(p);
+    const tokens=r.sentences[0];
+    const grids=document.createElement('div');grids.className='grids';
+    r.trace.forEach((matrix,i)=>{
+      const table=document.createElement('table');
+      table.innerHTML='<caption>Layer '+(i+1)+'</caption><tr><th>↓ / →</th>'+tokens.map(w=>'<th>'+w+'</th>').join('')+'</tr>'+matrix.map((row,j)=>'<tr><th>'+tokens[j]+'</th>'+row.map(a=>'<td style="background:rgba(20,115,95,'+a+');color:'+(a>.55?'white':'inherit')+'">'+Math.round(a*100)+'%</td>').join('')+'</tr>').join('');
+      grids.append(table);
+    });
+    t.append(grids);
+  }
+  const pre=document.createElement('pre');
+  pre.textContent=r.facts.map((f,i)=>r.sentences[i].join(' ').replace(' .','.')+' → ['+f.join(', ')+']  '+describe(f)).join('\n');
+  t.append(pre);
+}
+function ask(){
+  el('look').hidden=el('generation').hidden=true;
+  for(const k of ['answer','bars','gate','error'])el(k).textContent='';
+  try{
+    let r,facts;
+    if(V===3){
+      const mode=+el('mode').value;
+      el('color').hidden=!mode;
+      el('person').hidden=el('suffix').hidden=!!mode;
+      facts=start.map((f,i)=>f.map((_,j)=>+el('f'+i+j).value));
+      r=K.predict(model,facts,[mode,+el(mode?'color':'person').value,+el('object').value]);
+    }else{
+      r=K.predict(model,el('story').value,el('question').value);
+      facts=r.facts;
+      inspect(r);
+    }
+    el('answer').textContent=r.answer;
+    facts.forEach((f,i)=>{
+      const line=document.createElement('div'),a=pct(r.matches[i]);
+      line.innerHTML='<div class="line">'+describe(f)+'<span>'+a+'</span></div><div class="track"><div style="width:'+a+'"></div></div>';
+      el('bars').append(line);
+    });
+    el('gate').textContent='Match person '+pct(r.matchPerson)+' · Return person '+pct(r.returnPerson);
+    if(V===7){
+      generated=r.generated;count=generated.tokens.length;
+      el('generation').hidden=false;renderTokens();
+    }
+  }catch(e){el('error').textContent=e.message}
+}
+function show(msg){
+  const r=K.evaluate(model);
+  const metrics=[['Lookup steps',(model.router||model).steps],['Lookup',r.correct.reduce((a,b)=>a+b)+'/1000'],['Loss',r.loss.toFixed(4)]];
+  if(V>=5)metrics.push(['Fact encoder',r.facts+'/144']);
+  if(V===7)metrics.push(['Decoder',r.sentences+'/63']);
+  el('metrics').innerHTML=metrics.map(([l,x])=>'<div><small>'+l+'</small><b>'+x+'</b></div>').join('');
+  el('breakdown').textContent=r.correct.map((c,i)=>['Color','One owner','Two owners','Missing pair','Missing color'][i]+' '+c+'/200').join(' · ');
+  el('status').textContent=msg;ask();
+}
+el('reset').onclick=()=>{model=K.init();show('Reset to seed 42. Train to update the weights.')};
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{
+  K.train(model,+b.dataset.n);show('Trained locally. Save weights to keep your run.');
+});
+el('save').onclick=()=>{
+  const a=document.createElement('a');
+  const data=V===3?model:K.save(model);
+  a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));
+  a.download='kite-v'+V+'-'+(model.router||model).steps+'.json';
+  a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async()=>{
+  const f=el('file').files[0];if(!f)return;
+  try{
+    if(f.size>3000000)throw Error();
+    model=K.restore(JSON.parse(await f.text()));show('Loaded '+f.name);
+  }catch{el('status').textContent='Invalid V'+V+' checkpoint.'}
+  el('file').value='';
+};
+el('defaults').click();
+K.train(model,6000);
+show('Trained locally on opening. Each visit starts fresh.');
+</script></html>

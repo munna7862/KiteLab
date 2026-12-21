@@ -1,0 +1,546 @@
+{
+  "config": {
+    "width": 32,
+    "depth": 2,
+    "context": 96,
+    "vocab": 341,
+    "modern": false
+  },
+  "tokenizer": {
+    "merges": [
+      [
+        38,
+        110
+      ],
+      [
+        262,
+        103
+      ],
+      [
+        263,
+        121
+      ],
+      [
+        38,
+        103
+      ],
+      [
+        38,
+        104
+      ],
+      [
+        117,
+        120
+      ],
+      [
+        114,
+        114
+      ],
+      [
+        120,
+        107
+      ],
+      [
+        114,
+        107
+      ],
+      [
+        266,
+        117
+      ],
+      [
+        267,
+        103
+      ],
+      [
+        266,
+        103
+      ],
+      [
+        273,
+        268
+      ],
+      [
+        38,
+        127
+      ],
+      [
+        275,
+        107
+      ],
+      [
+        276,
+        268
+      ],
+      [
+        277,
+        117
+      ],
+      [
+        278,
+        125
+      ],
+      [
+        38,
+        109
+      ],
+      [
+        280,
+        269
+      ],
+      [
+        281,
+        107
+      ],
+      [
+        282,
+        116
+      ],
+      [
+        38,
+        118
+      ],
+      [
+        284,
+        123
+      ],
+      [
+        285,
+        120
+      ],
+      [
+        286,
+        118
+      ],
+      [
+        287,
+        270
+      ],
+      [
+        271,
+        103
+      ],
+      [
+        289,
+        122
+      ],
+      [
+        38,
+        121
+      ],
+      [
+        291,
+        105
+      ],
+      [
+        292,
+        103
+      ],
+      [
+        293,
+        120
+      ],
+      [
+        294,
+        108
+      ],
+      [
+        266,
+        111
+      ],
+      [
+        296,
+        105
+      ],
+      [
+        297,
+        127
+      ],
+      [
+        298,
+        105
+      ],
+      [
+        299,
+        270
+      ],
+      [
+        38,
+        113
+      ],
+      [
+        301,
+        111
+      ],
+      [
+        302,
+        122
+      ],
+      [
+        303,
+        107
+      ],
+      [
+        266,
+        114
+      ],
+      [
+        305,
+        123
+      ],
+      [
+        306,
+        107
+      ],
+      [
+        271,
+        117
+      ],
+      [
+        308,
+        113
+      ],
+      [
+        265,
+        116
+      ],
+      [
+        38,
+        272
+      ],
+      [
+        311,
+        116
+      ],
+      [
+        312,
+        109
+      ],
+      [
+        313,
+        107
+      ],
+      [
+        38,
+        269
+      ],
+      [
+        315,
+        106
+      ],
+      [
+        71,
+        124
+      ],
+      [
+        317,
+        103
+      ],
+      [
+        82,
+        107
+      ],
+      [
+        319,
+        117
+      ],
+      [
+        80,
+        117
+      ],
+      [
+        321,
+        110
+      ],
+      [
+        322,
+        116
+      ],
+      [
+        82,
+        111
+      ],
+      [
+        324,
+        116
+      ],
+      [
+        325,
+        103
+      ],
+      [
+        84,
+        272
+      ],
+      [
+        84,
+        117
+      ],
+      [
+        328,
+        267
+      ],
+      [
+        74,
+        103
+      ],
+      [
+        330,
+        124
+      ],
+      [
+        331,
+        111
+      ],
+      [
+        332,
+        106
+      ],
+      [
+        83,
+        103
+      ],
+      [
+        334,
+        127
+      ],
+      [
+        335,
+        103
+      ],
+      [
+        75,
+        114
+      ],
+      [
+        337,
+        111
+      ],
+      [
+        89,
+        103
+      ],
+      [
+        339,
+        115
+      ]
+    ]
+  },
+  "step": 220,
+  "steps": 220,
+  "chat": false,
+  "seconds": 0.9512796000344679,
+  "tokens": 18480,
+  "history": [
+    [
+      0,
+      null,
+      5.789087256606744
+    ],
+    [
+      22,
+      3.056191921234131,
+      2.919650953643176
+    ],
+    [
+      44,
+      1.2742258310317993,
+      1.2418537918402224
+    ],
+    [
+      66,
+      0.9548479914665222,
+      0.9469839212845783
+    ],
+    [
+      88,
+      0.8919954895973206,
+      0.8932395078697983
+    ],
+    [
+      110,
+      0.8656397461891174,
+      0.8823916766108298
+    ],
+    [
+      132,
+      0.8553600311279297,
+      0.8766282139992227
+    ],
+    [
+      154,
+      0.8810533881187439,
+      0.8660232388243383
+    ],
+    [
+      176,
+      0.8621999621391296,
+      0.8693970660774075
+    ],
+    [
+      198,
+      0.8719075322151184,
+      0.8856134998555086
+    ],
+    [
+      220,
+      0.8671500086784363,
+      0.8531701224190849
+    ]
+  ],
+  "parameters": 49792,
+  "version": 27,
+  "preset": "learning",
+  "loss": {
+    "train": 0.8599394389561245,
+    "valid": 0.8531701224190849,
+    "test": 0.8662106650216239
+  },
+  "perplexity": 2.377883164009004,
+  "examples": [
+    [
+      "train",
+      "Noor has a",
+      "Noor has a green bicycle.",
+      "Noor has a green scarf."
+    ],
+    [
+      "train",
+      "Maya has a",
+      "Maya has a purple kite.",
+      "Maya has a green scarf."
+    ],
+    [
+      "train",
+      "David has a",
+      "David has a blue book.",
+      "David has a green scarf."
+    ],
+    [
+      "train",
+      "Ava has a",
+      "Ava has a green kite.",
+      "Ava has a green scarf."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a blue ball.",
+      "John has a green scarf."
+    ],
+    [
+      "train",
+      "David has an",
+      "David has an orange ball.",
+      "David has an orange scarf."
+    ],
+    [
+      "train",
+      "Maya has a",
+      "Maya has a blue ball.",
+      "Maya has a green scarf."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a yellow ball.",
+      "John has a green scarf."
+    ],
+    [
+      "train",
+      "Lina has a",
+      "Lina has a blue bicycle.",
+      "Lina has a green scarf."
+    ],
+    [
+      "train",
+      "Eli has a",
+      "Eli has a yellow boat.",
+      "Eli has a green scarf."
+    ],
+    [
+      "train",
+      "John has a",
+      "John has a purple ball.",
+      "John has a green scarf."
+    ],
+    [
+      "train",
+      "Ava has an",
+      "Ava has an orange book.",
+      "Ava has an orange scarf."
+    ],
+    [
+      "test",
+      "Leo has a",
+      "Leo has a green kite.",
+      "Leo has a green scarf."
+    ],
+    [
+      "test",
+      "Noor has an",
+      "Noor has an orange kite.",
+      "Noor has an orange scarf."
+    ],
+    [
+      "test",
+      "Maya has an",
+      "Maya has an orange book.",
+      "Maya has an orange scarf."
+    ],
+    [
+      "test",
+      "Nora has a",
+      "Nora has a yellow scarf.",
+      "Nora has a green scarf."
+    ],
+    [
+      "test",
+      "Ava has a",
+      "Ava has a green ball.",
+      "Ava has a green scarf."
+    ],
+    [
+      "test",
+      "Eli has a",
+      "Eli has a blue scarf.",
+      "Eli has a green scarf."
+    ],
+    [
+      "test",
+      "Sam has a",
+      "Sam has a blue boat.",
+      "Sam has a green scarf."
+    ],
+    [
+      "test",
+      "Maya has a",
+      "Maya has a blue bicycle.",
+      "Maya has a green scarf."
+    ],
+    [
+      "test",
+      "Noor has a",
+      "Noor has a green boat.",
+      "Noor has a green scarf."
+    ],
+    [
+      "test",
+      "Lina has a",
+      "Lina has a yellow kite.",
+      "Lina has a green scarf."
+    ],
+    [
+      "test",
+      "David has a",
+      "David has a purple book.",
+      "David has a green scarf."
+    ],
+    [
+      "test",
+      "Eli has a",
+      "Eli has a red book.",
+      "Eli has a green scarf."
+    ]
+  ]
+}

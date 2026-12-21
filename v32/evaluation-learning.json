@@ -1,0 +1,2126 @@
+{
+  "config": {
+    "width": 80,
+    "depth": 3,
+    "context": 128,
+    "vocab": 512,
+    "modern": true
+  },
+  "tokenizer": {
+    "merges": [
+      [
+        38,
+        103
+      ],
+      [
+        38,
+        104
+      ],
+      [
+        110,
+        103
+      ],
+      [
+        38,
+        264
+      ],
+      [
+        265,
+        121
+      ],
+      [
+        38,
+        122
+      ],
+      [
+        110,
+        107
+      ],
+      [
+        120,
+        107
+      ],
+      [
+        38,
+        121
+      ],
+      [
+        232,
+        134
+      ],
+      [
+        267,
+        268
+      ],
+      [
+        38,
+        109
+      ],
+      [
+        111,
+        116
+      ],
+      [
+        117,
+        120
+      ],
+      [
+        113,
+        107
+      ],
+      [
+        114,
+        114
+      ],
+      [
+        114,
+        107
+      ],
+      [
+        111,
+        106
+      ],
+      [
+        38,
+        127
+      ],
+      [
+        38,
+        125
+      ],
+      [
+        263,
+        117
+      ],
+      [
+        281,
+        103
+      ],
+      [
+        275,
+        103
+      ],
+      [
+        263,
+        111
+      ],
+      [
+        276,
+        106
+      ],
+      [
+        267,
+        117
+      ],
+      [
+        274,
+        109
+      ],
+      [
+        270,
+        103
+      ],
+      [
+        271,
+        162
+      ],
+      [
+        273,
+        117
+      ],
+      [
+        291,
+        288
+      ],
+      [
+        271,
+        163
+      ],
+      [
+        103,
+        120
+      ],
+      [
+        38,
+        118
+      ],
+      [
+        103,
+        122
+      ],
+      [
+        107,
+        116
+      ],
+      [
+        111,
+        122
+      ],
+      [
+        109,
+        107
+      ],
+      [
+        117,
+        125
+      ],
+      [
+        123,
+        120
+      ],
+      [
+        270,
+        105
+      ],
+      [
+        107,
+        277
+      ],
+      [
+        280,
+        303
+      ],
+      [
+        304,
+        300
+      ],
+      [
+        295,
+        301
+      ],
+      [
+        306,
+        118
+      ],
+      [
+        307,
+        278
+      ],
+      [
+        273,
+        269
+      ],
+      [
+        309,
+        297
+      ],
+      [
+        262,
+        116
+      ],
+      [
+        269,
+        106
+      ],
+      [
+        117,
+        123
+      ],
+      [
+        114,
+        111
+      ],
+      [
+        38,
+        312
+      ],
+      [
+        71,
+        124
+      ],
+      [
+        316,
+        103
+      ],
+      [
+        263,
+        114
+      ],
+      [
+        318,
+        123
+      ],
+      [
+        319,
+        107
+      ],
+      [
+        263,
+        103
+      ],
+      [
+        117,
+        113
+      ],
+      [
+        89,
+        103
+      ],
+      [
+        323,
+        115
+      ],
+      [
+        282,
+        322
+      ],
+      [
+        75,
+        314
+      ],
+      [
+        282,
+        296
+      ],
+      [
+        321,
+        277
+      ],
+      [
+        84,
+        284
+      ],
+      [
+        298,
+        107
+      ],
+      [
+        82,
+        107
+      ],
+      [
+        331,
+        117
+      ],
+      [
+        302,
+        294
+      ],
+      [
+        333,
+        108
+      ],
+      [
+        116,
+        299
+      ],
+      [
+        285,
+        105
+      ],
+      [
+        336,
+        127
+      ],
+      [
+        337,
+        105
+      ],
+      [
+        338,
+        278
+      ],
+      [
+        38,
+        113
+      ],
+      [
+        340,
+        330
+      ],
+      [
+        280,
+        313
+      ],
+      [
+        38,
+        85
+      ],
+      [
+        285,
+        120
+      ],
+      [
+        344,
+        106
+      ],
+      [
+        38,
+        284
+      ],
+      [
+        346,
+        335
+      ],
+      [
+        93,
+        268
+      ],
+      [
+        262,
+        269
+      ],
+      [
+        262,
+        121
+      ],
+      [
+        343,
+        116
+      ],
+      [
+        348,
+        269
+      ],
+      [
+        350,
+        286
+      ],
+      [
+        38,
+        290
+      ],
+      [
+        262,
+        115
+      ],
+      [
+        289,
+        279
+      ],
+      [
+        283,
+        114
+      ],
+      [
+        357,
+        286
+      ],
+      [
+        283,
+        127
+      ],
+      [
+        289,
+        125
+      ],
+      [
+        74,
+        103
+      ],
+      [
+        361,
+        124
+      ],
+      [
+        362,
+        279
+      ],
+      [
+        82,
+        274
+      ],
+      [
+        364,
+        103
+      ],
+      [
+        80,
+        117
+      ],
+      [
+        366,
+        110
+      ],
+      [
+        367,
+        116
+      ],
+      [
+        127,
+        103
+      ],
+      [
+        83,
+        103
+      ],
+      [
+        84,
+        117
+      ],
+      [
+        371,
+        275
+      ],
+      [
+        370,
+        369
+      ],
+      [
+        38,
+        115
+      ],
+      [
+        117,
+        116
+      ],
+      [
+        38,
+        108
+      ],
+      [
+        38,
+        105
+      ],
+      [
+        270,
+        122
+      ],
+      [
+        121,
+        122
+      ],
+      [
+        38,
+        114
+      ],
+      [
+        120,
+        279
+      ],
+      [
+        117,
+        117
+      ],
+      [
+        38,
+        317
+      ],
+      [
+        380,
+        103
+      ],
+      [
+        38,
+        326
+      ],
+      [
+        263,
+        381
+      ],
+      [
+        386,
+        299
+      ],
+      [
+        38,
+        324
+      ],
+      [
+        374,
+        294
+      ],
+      [
+        384,
+        276
+      ],
+      [
+        376,
+        117
+      ],
+      [
+        391,
+        269
+      ],
+      [
+        392,
+        379
+      ],
+      [
+        38,
+        329
+      ],
+      [
+        378,
+        296
+      ],
+      [
+        395,
+        111
+      ],
+      [
+        396,
+        375
+      ],
+      [
+        302,
+        110
+      ],
+      [
+        398,
+        382
+      ],
+      [
+        399,
+        114
+      ],
+      [
+        389,
+        276
+      ],
+      [
+        401,
+        122
+      ],
+      [
+        111,
+        121
+      ],
+      [
+        38,
+        332
+      ],
+      [
+        38,
+        117
+      ],
+      [
+        107,
+        106
+      ],
+      [
+        38,
+        363
+      ],
+      [
+        38,
+        373
+      ],
+      [
+        103,
+        118
+      ],
+      [
+        405,
+        108
+      ],
+      [
+        38,
+        365
+      ],
+      [
+        38,
+        368
+      ],
+      [
+        38,
+        372
+      ],
+      [
+        38,
+        403
+      ],
+      [
+        103,
+        114
+      ],
+      [
+        90,
+        268
+      ],
+      [
+        311,
+        106
+      ],
+      [
+        107,
+        120
+      ],
+      [
+        377,
+        409
+      ],
+      [
+        419,
+        298
+      ],
+      [
+        420,
+        415
+      ],
+      [
+        120,
+        117
+      ],
+      [
+        38,
+        274
+      ],
+      [
+        38,
+        298
+      ],
+      [
+        103,
+        116
+      ],
+      [
+        111,
+        114
+      ],
+      [
+        38,
+        89
+      ],
+      [
+        107,
+        122
+      ],
+      [
+        123,
+        116
+      ],
+      [
+        122,
+        121
+      ],
+      [
+        103,
+        105
+      ],
+      [
+        103,
+        274
+      ],
+      [
+        107,
+        121
+      ],
+      [
+        283,
+        122
+      ],
+      [
+        109,
+        110
+      ],
+      [
+        108,
+        122
+      ],
+      [
+        262,
+        104
+      ],
+      [
+        38,
+        107
+      ],
+      [
+        121,
+        121
+      ],
+      [
+        38,
+        116
+      ],
+      [
+        103,
+        111
+      ],
+      [
+        434,
+        418
+      ],
+      [
+        38,
+        106
+      ],
+      [
+        275,
+        116
+      ],
+      [
+        120,
+        403
+      ],
+      [
+        427,
+        429
+      ],
+      [
+        38,
+        268
+      ],
+      [
+        106,
+        297
+      ],
+      [
+        107,
+        105
+      ],
+      [
+        270,
+        107
+      ],
+      [
+        262,
+        109
+      ],
+      [
+        376,
+        422
+      ],
+      [
+        452,
+        115
+      ],
+      [
+        377,
+        114
+      ],
+      [
+        38,
+        314
+      ],
+      [
+        38,
+        71
+      ],
+      [
+        38,
+        79
+      ],
+      [
+        117,
+        375
+      ],
+      [
+        295,
+        117
+      ],
+      [
+        114,
+        106
+      ],
+      [
+        441,
+        422
+      ],
+      [
+        281,
+        107
+      ],
+      [
+        268,
+        106
+      ],
+      [
+        376,
+        114
+      ],
+      [
+        117,
+        301
+      ],
+      [
+        313,
+        435
+      ],
+      [
+        38,
+        278
+      ],
+      [
+        377,
+        444
+      ],
+      [
+        468,
+        418
+      ],
+      [
+        38,
+        445
+      ],
+      [
+        378,
+        294
+      ],
+      [
+        105,
+        107
+      ],
+      [
+        374,
+        107
+      ],
+      [
+        437,
+        121
+      ],
+      [
+        474,
+        275
+      ],
+      [
+        475,
+        104
+      ],
+      [
+        262,
+        122
+      ],
+      [
+        120,
+        431
+      ],
+      [
+        281,
+        298
+      ],
+      [
+        479,
+        110
+      ],
+      [
+        295,
+        409
+      ],
+      [
+        481,
+        418
+      ],
+      [
+        281,
+        382
+      ],
+      [
+        483,
+        448
+      ],
+      [
+        264,
+        122
+      ],
+      [
+        279,
+        107
+      ],
+      [
+        451,
+        432
+      ],
+      [
+        454,
+        313
+      ],
+      [
+        488,
+        106
+      ],
+      [
+        489,
+        121
+      ],
+      [
+        38,
+        269
+      ],
+      [
+        437,
+        313
+      ],
+      [
+        492,
+        122
+      ],
+      [
+        120,
+        300
+      ],
+      [
+        294,
+        122
+      ],
+      [
+        378,
+        375
+      ],
+      [
+        298,
+        122
+      ],
+      [
+        107,
+        312
+      ],
+      [
+        422,
+        439
+      ],
+      [
+        295,
+        296
+      ],
+      [
+        500,
+        110
+      ],
+      [
+        38,
+        375
+      ],
+      [
+        103,
+        439
+      ],
+      [
+        124,
+        297
+      ],
+      [
+        38,
+        75
+      ],
+      [
+        270,
+        264
+      ],
+      [
+        506,
+        106
+      ],
+      [
+        507,
+        300
+      ],
+      [
+        377,
+        110
+      ],
+      [
+        509,
+        426
+      ],
+      [
+        510,
+        106
+      ]
+    ]
+  },
+  "step": 1400,
+  "steps": 1400,
+  "chat": true,
+  "seconds": 33.05130500002997,
+  "tokens": 110527,
+  "history": [
+    [
+      0,
+      null,
+      4.613567826438085
+    ],
+    [
+      140,
+      0.20415567699819803,
+      0.11315862472447971
+    ],
+    [
+      280,
+      0.004631335265003145,
+      0.003257632297647875
+    ],
+    [
+      420,
+      0.009745534509420395,
+      0.004274678769084693
+    ],
+    [
+      560,
+      0.0020944601856172085,
+      0.0010632255119876672
+    ],
+    [
+      700,
+      0.0006183728255564347,
+      0.0005193280955871283
+    ],
+    [
+      840,
+      0.0007708881457801908,
+      0.0004138352275736588
+    ],
+    [
+      980,
+      0.00042506815952947363,
+      0.0003515341711141127
+    ],
+    [
+      1120,
+      0.0005520621634786949,
+      0.0003176382071954214
+    ],
+    [
+      1260,
+      0.0004767783684656024,
+      0.0002950626756932776
+    ],
+    [
+      1400,
+      0.000445489160483703,
+      0.00027635592393745475
+    ]
+  ],
+  "parameters": 314800,
+  "version": 32,
+  "preset": "learning",
+  "loss": {
+    "train": 0.000465791542576786,
+    "valid": 0.00027635592393745475,
+    "test": 0.021697209527095158
+  },
+  "perplexity": 1.0219343056474985,
+  "examples": [
+    [
+      "train",
+      " What is the capital of Spain?",
+      "Madrid is the capital of Spain.",
+      "Madrid is the capital of Spain."
+    ],
+    [
+      "train",
+      " Maya has a green scarf. What color is Maya's scarf?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Noor has a blue kite. Who has the kite?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "train",
+      " Lina has a blue book. What color is Lina's book?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Eli has a blue book. Who has the book?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "train",
+      " Sam has an orange book. What color is the book?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " David has an orange book. What color is the book?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Ava has a green kite. What color is the kite?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Noor has a red bicycle. Who has the bicycle?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "train",
+      " Lina has an orange boat. What color is the boat?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Lina has a yellow bicycle. Who has the bicycle?",
+      "Lina.",
+      "Lina."
+    ],
+    [
+      "train",
+      " John has an orange kite. What color is John's kite?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " How many days are in a week?",
+      "There are seven days in a week.",
+      "There are seven days in a week."
+    ],
+    [
+      "train",
+      " Leo has a blue kite. What color is Leo's kite?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " David has a blue boat. What color is the boat?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Maya has a green book. What color is the book?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Noor has a green scarf. What color is the scarf?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Leo has a purple book. Who has the book?",
+      "Leo.",
+      "Leo."
+    ],
+    [
+      "train",
+      " Ava has a green scarf. What color is Ava's scarf?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Where does the Sun rise?",
+      "The Sun rises in the east.",
+      "The Sun rises in the east."
+    ],
+    [
+      "train",
+      " Maya has a green ball. What color is Maya's ball?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Eli has a green kite. What color is the kite?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Noor has a green book. What color is Noor's book?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " David has a green bicycle. What color is the bicycle?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " What is the capital of Egypt?",
+      "Cairo is the capital of Egypt.",
+      "Cairo is the capital of Egypt."
+    ],
+    [
+      "train",
+      " Maya has a red scarf. What color is the scarf?",
+      "red.",
+      "red."
+    ],
+    [
+      "train",
+      " What do roots absorb?",
+      "Roots absorb water and minerals from the soil.",
+      "Roots absorb water and minerals from the soil."
+    ],
+    [
+      "train",
+      " Sam has a red boat. Who has the boat?",
+      "Sam.",
+      "Sam."
+    ],
+    [
+      "train",
+      " Noor has a yellow bicycle. What color is Noor's bicycle?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " Eli has a purple scarf. Who has the scarf?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "train",
+      " Eli has a green boat. What color is Eli's boat?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Nora has a blue boat. What color is Nora's boat?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Maya has a red scarf. What color is Maya's scarf?",
+      "red.",
+      "red."
+    ],
+    [
+      "train",
+      " Noor has a blue scarf. Who has the scarf?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "train",
+      " Lina has a blue ball. What color is the ball?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " What do roots absorb?",
+      "Roots absorb water and minerals from the soil.",
+      "Roots absorb water and minerals from the soil."
+    ],
+    [
+      "train",
+      " What is the capital of France?",
+      "Paris is the capital of France.",
+      "Paris is the capital of France."
+    ],
+    [
+      "train",
+      " Leo has a green scarf. What color is Leo's scarf?",
+      "green.",
+      "green."
+    ],
+    [
+      "train",
+      " Leo has a purple book. What color is the book?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "train",
+      " Lina has a red ball. What color is Lina's ball?",
+      "red.",
+      "red."
+    ],
+    [
+      "train",
+      " What is the capital of Canada?",
+      "Ottawa is the capital of Canada.",
+      "Ottawa is the capital of Canada."
+    ],
+    [
+      "train",
+      " Eli has a blue kite. What color is Eli's kite?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Eli has a yellow scarf. What color is the scarf?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " What is the capital of Kenya?",
+      "Nairobi is the capital of Kenya.",
+      "Nairobi is the capital of Kenya."
+    ],
+    [
+      "train",
+      " What do bees collect?",
+      "Bees collect nectar and pollen.",
+      "Bees collect nectar and pollen."
+    ],
+    [
+      "train",
+      " Maya has a purple book. Who has the book?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "train",
+      " Leo has a blue boat. What color is the boat?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Ava has a blue book. What color is the book?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " What is the capital of Egypt?",
+      "Cairo is the capital of Egypt.",
+      "Cairo is the capital of Egypt."
+    ],
+    [
+      "train",
+      " Eli has a blue bicycle. What color is the bicycle?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " John has an orange kite. What color is the kite?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Lina has a red kite. What color is Lina's kite?",
+      "red.",
+      "red."
+    ],
+    [
+      "train",
+      " Maya has a red bicycle. Who has the bicycle?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "train",
+      " Sam has an orange ball. What color is Sam's ball?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Nora has a purple scarf. Who has the scarf?",
+      "Nora.",
+      "Nora."
+    ],
+    [
+      "train",
+      " Ava has a blue book. Who has the book?",
+      "Ava.",
+      "Ava."
+    ],
+    [
+      "train",
+      " John has a blue scarf. Who has the scarf?",
+      "John.",
+      "John."
+    ],
+    [
+      "train",
+      " John has a blue scarf. What color is John's scarf?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Maya has a blue ball. What color is Maya's ball?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " David has a yellow book. What color is David's book?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " Ava has a yellow ball. What color is the ball?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " Eli has a yellow scarf. Who has the scarf?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "train",
+      " David has an orange boat. What color is the boat?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " What is the capital of Italy?",
+      "Rome is the capital of Italy.",
+      "Rome is the capital of Italy."
+    ],
+    [
+      "train",
+      " Noor has a purple kite. Who has the kite?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "train",
+      " What is a seed?",
+      "A seed contains a young plant.",
+      "A seed contains a young plant."
+    ],
+    [
+      "train",
+      " Eli has a purple boat. What color is the boat?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "train",
+      " Maya has a yellow bicycle. What color is Maya's bicycle?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " Noor has an orange scarf. What color is the scarf?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Ava has an orange book. Who has the book?",
+      "Ava.",
+      "Ava."
+    ],
+    [
+      "train",
+      " Nora has a blue bicycle. What color is the bicycle?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "train",
+      " Noor has an orange ball. What color is Noor's ball?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Leo has a blue bicycle. Who has the bicycle?",
+      "Leo.",
+      "Leo."
+    ],
+    [
+      "train",
+      " David has an orange ball. What color is David's ball?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "train",
+      " Noor has a yellow boat. What color is the boat?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "train",
+      " Maya has a green scarf. Who has the scarf?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "train",
+      " How many days are in a week?",
+      "There are seven days in a week.",
+      "There are seven days in a week."
+    ],
+    [
+      "train",
+      " David has a green book. Who has the book?",
+      "David.",
+      "David."
+    ],
+    [
+      "train",
+      " Sam has a purple boat. What color is the boat?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "train",
+      " What is the capital of France?",
+      "Paris is the capital of France.",
+      "Paris is the capital of France."
+    ],
+    [
+      "test",
+      " Ava has a yellow boat. What color is Ava's boat?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " John has a blue kite. What color is John's kite?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Sam has a purple kite. What color is the kite?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Lina has a purple bicycle. What color is the bicycle?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Maya has a red kite. What color is the kite?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Name the capital of Japan.",
+      "Tokyo is the capital of Japan.",
+      "Tokyo is the capital of Japan."
+    ],
+    [
+      "test",
+      " Lina has a yellow kite. Who has the kite?",
+      "Lina.",
+      "Lina."
+    ],
+    [
+      "test",
+      " Noor has a green boat. What color is the boat?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Eli has a red book. What color is Eli's book?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Sam has an orange bicycle. What color is Sam's bicycle?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Sam has a blue boat. Who has the boat?",
+      "Sam.",
+      "Sam."
+    ],
+    [
+      "test",
+      " Noor has a green boat. What color is Noor's boat?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Eli has a purple ball. Who has the ball?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "test",
+      " Noor has an orange kite. What color is the kite?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Sam has a red ball. What color is the ball?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Ava has a yellow boat. Who has the boat?",
+      "Ava.",
+      "Ava."
+    ],
+    [
+      "test",
+      " Sam has a purple kite. What color is Sam's kite?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " John has a green bicycle. What color is John's bicycle?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Leo has a green kite. Who has the kite?",
+      "Leo.",
+      "Leo."
+    ],
+    [
+      "test",
+      " John has a blue kite. Who has the kite?",
+      "John.",
+      "John."
+    ],
+    [
+      "test",
+      " Name the capital of Italy.",
+      "Rome is the capital of Italy.",
+      "Rome is the capital of Italy."
+    ],
+    [
+      "test",
+      " Eli has a blue scarf. Who has the scarf?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "test",
+      " Eli has a blue scarf. What color is the scarf?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Maya has a blue bicycle. Who has the bicycle?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "test",
+      " Ava has a green ball. What color is Ava's ball?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Name the capital of Kenya.",
+      "Nairobi is the capital of Kenya.",
+      "Nairobi is the capital of Kenya."
+    ],
+    [
+      "test",
+      " Eli has a purple ball. What color is the ball?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Lina has a purple bicycle. What color is Lina's bicycle?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Lina has a yellow kite. What color is the kite?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Ava has a green ball. What color is the ball?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Maya has an orange book. What color is Maya's book?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Sam has an orange bicycle. Who has the bicycle?",
+      "Sam.",
+      "Sam."
+    ],
+    [
+      "test",
+      " Maya has an orange book. Who has the book?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "test",
+      " Maya has a red kite. What color is Maya's kite?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Eli has an orange boat. What color is Eli's boat?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " David has a purple book. What color is David's book?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Lina has a red boat. Who has the boat?",
+      "Lina.",
+      "Lina."
+    ],
+    [
+      "test",
+      " David has a red bicycle. What color is David's bicycle?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Maya has an orange book. What color is the book?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " David has an orange scarf. What color is David's scarf?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Maya has a red kite. Who has the kite?",
+      "Maya.",
+      "Maya."
+    ],
+    [
+      "test",
+      " Noor has a green boat. Who has the boat?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "test",
+      " Eli has a red book. Who has the book?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "test",
+      " Name the capital of Canada.",
+      "Ottawa is the capital of Canada.",
+      "Otawa is the capital of Canada."
+    ],
+    [
+      "test",
+      " Nora has a yellow scarf. Who has the scarf?",
+      "Nora.",
+      "Nora."
+    ],
+    [
+      "test",
+      " Nora has a yellow scarf. What color is the scarf?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Nora has a green book. What color is Nora's book?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " David has an orange scarf. What color is the scarf?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Eli has a red book. What color is the book?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Noor has a blue ball. Who has the ball?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "test",
+      " Leo has a green kite. What color is the kite?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Eli has an orange boat. What color is the boat?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Noor has a blue ball. What color is Noor's ball?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Eli has a blue scarf. What color is Eli's scarf?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " David has a red bicycle. Who has the bicycle?",
+      "David.",
+      "David."
+    ],
+    [
+      "test",
+      " David has a purple book. What color is the book?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Sam has a red ball. Who has the ball?",
+      "Sam.",
+      "Sam."
+    ],
+    [
+      "test",
+      " Noor has an orange kite. Who has the kite?",
+      "Noor.",
+      "Noor."
+    ],
+    [
+      "test",
+      " Eli has an orange boat. Who has the boat?",
+      "Eli.",
+      "Eli."
+    ],
+    [
+      "test",
+      " Lina has a red boat. What color is the boat?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Nora has a green book. Who has the book?",
+      "Nora.",
+      "Nora."
+    ],
+    [
+      "test",
+      " Maya has a blue bicycle. What color is the bicycle?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Leo has a yellow bicycle. What color is Leo's bicycle?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Lina has a red boat. What color is Lina's boat?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Lina has a purple bicycle. Who has the bicycle?",
+      "Lina.",
+      "Lina."
+    ],
+    [
+      "test",
+      " Noor has a blue ball. What color is the ball?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " John has a blue kite. What color is the kite?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Name the capital of Spain.",
+      "Madrid is the capital of Spain.",
+      "Madrid is the capital of Spain."
+    ],
+    [
+      "test",
+      " Noor has an orange kite. What color is Noor's kite?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Name the capital of India.",
+      "New Delhi is the capital of India.",
+      "New Delhi is the capital of India."
+    ],
+    [
+      "test",
+      " Ava has a green ball. Who has the ball?",
+      "Ava.",
+      "Ava."
+    ],
+    [
+      "test",
+      " Sam has a blue boat. What color is Sam's boat?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Sam has a purple kite. Who has the kite?",
+      "Sam.",
+      "Sam."
+    ],
+    [
+      "test",
+      " David has an orange scarf. Who has the scarf?",
+      "David.",
+      "David."
+    ],
+    [
+      "test",
+      " Ava has a yellow boat. What color is the boat?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " John has a green bicycle. Who has the bicycle?",
+      "John.",
+      "John."
+    ],
+    [
+      "test",
+      " Leo has a yellow bicycle. Who has the bicycle?",
+      "Leo.",
+      "Leo."
+    ],
+    [
+      "test",
+      " Sam has a red ball. What color is Sam's ball?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " David has a red bicycle. What color is the bicycle?",
+      "red.",
+      "red."
+    ],
+    [
+      "test",
+      " Name the capital of Egypt.",
+      "Cairo is the capital of Egypt.",
+      "Cairo is the capital of Ittta."
+    ],
+    [
+      "test",
+      " Name the capital of France.",
+      "Paris is the capital of France.",
+      "Paris is the capital of France."
+    ],
+    [
+      "test",
+      " Nora has a green book. What color is the book?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " David has a purple book. Who has the book?",
+      "David.",
+      "David."
+    ],
+    [
+      "test",
+      " Sam has an orange bicycle. What color is the bicycle?",
+      "orange.",
+      "orange."
+    ],
+    [
+      "test",
+      " Leo has a green kite. What color is Leo's kite?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " John has a green bicycle. What color is the bicycle?",
+      "green.",
+      "green."
+    ],
+    [
+      "test",
+      " Leo has a yellow bicycle. What color is the bicycle?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Nora has a yellow scarf. What color is Nora's scarf?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Sam has a blue boat. What color is the boat?",
+      "blue.",
+      "blue."
+    ],
+    [
+      "test",
+      " Eli has a purple ball. What color is Eli's ball?",
+      "purple.",
+      "purple."
+    ],
+    [
+      "test",
+      " Lina has a yellow kite. What color is Lina's kite?",
+      "yellow.",
+      "yellow."
+    ],
+    [
+      "test",
+      " Maya has a blue bicycle. What color is Maya's bicycle?",
+      "blue.",
+      "blue."
+    ]
+  ],
+  "trainHits": [
+    80,
+    80
+  ],
+  "testHits": [
+    90,
+    92
+  ]
+}

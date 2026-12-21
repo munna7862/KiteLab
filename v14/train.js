@@ -1,0 +1,11 @@
+'use strict';
+const K=require('./model'),fs=require('node:fs');
+const path=f=>require('node:path').join(__dirname,f);
+const model=K.version>=13?K.restore(JSON.parse(fs.readFileSync(path('pretrained.json'),'utf8')),true):K.init();
+const n=K.version===12?1200:4000;
+const loss=K.train(model,n);
+const data=JSON.stringify(K.save(model));
+fs.writeFileSync(path('checkpoint.json'),data+'\n');
+const base=K.version>=13?fs.readFileSync(path('pretrained.json'),'utf8'):'null';
+fs.writeFileSync(path('weights.js'),'const trained='+data+';const pretrained='+base+';\n');
+console.log('V'+K.version,loss,K.evaluate(model),K.version===15?K.evaluate(model,true):'',K.generate(model,K.version===12?'Maya has a':"Maya has a red kite. Leo has a blue kite. What color is Maya's kite?").text);
