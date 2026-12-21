@@ -6,3 +6,6 @@ __pycache__/
 practice-*
 resume-*
 *.tmp
+
+# V36 training runs, rebuilt by experiment.py
+runs/

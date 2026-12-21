@@ -1,6 +1,6 @@
 # KiteLab
 
-Learn how language models work by building one in 35 small steps. V1 is a single attention head with 153 numbers that answers "What color is Maya's kite?". V35 is a GPT-style chat model with up to 1.1 million parameters that you can train on your own CPU.
+Learn how language models work by building one in 36 small steps. V1 is a single attention head with 153 numbers that answers "What color is Maya's kite?". V35 is a GPT-style chat model with up to 1.1 million parameters that you can train on your own CPU. V36 measures what that model really learned.
 
 Every model here was trained from random weights on small datasets made for these lessons. The lessons run locally, with no API key and no pretrained downloads.
 
@@ -10,7 +10,7 @@ Every model here was trained from random weights on small datasets made for thes
 2. Open **VERSIONS.html** in a browser. It is a searchable guide to every version, with a first experiment for each. GitHub shows only its source code, so open your local copy.
 3. Pick a version and open its **index.html**. The browser demos work offline with nothing to install.
 
-Short of time? Try V1, [V8](v8/README.md), [V13](v13/README.md), [V28](v28/README.md) and [V35](v35/README.md).
+Short of time? Try V1, [V8](v8/README.md), [V13](v13/README.md), [V28](v28/README.md), [V35](v35/README.md) and [V36](v36/README.md).
 
 ## The lessons
 
@@ -24,6 +24,7 @@ V1 (this folder) to [V4](v4/README.md) | Attention as fact lookup, then turning 
 [V22](v22/README.md) to [V25](v25/README.md) | Ownership transfers, abstaining, retrieval and a small assistant | V21 weights plus programmed features
 [V26](v26/README.md) to [V31](v31/README.md) | Raw text, byte-pair encoding, RoPE, RMSNorm, SwiGLU and scaling | PyTorch
 [V32](v32/README.md) to [V35](v35/README.md) | Instruction tuning, KV cache, int8, evaluation and local chat | PyTorch
+[V36](v36/README.md) | Scoring by question type and testing changes to the training data | PyTorch
 
 Each version has its own folder with a README, model code, trained weights, tests and a demo. V1 lives in this folder.
 
@@ -33,7 +34,7 @@ V1 to V16 need only Node.js. From a version's folder:
 
     node test.js
 
-V17 to V35 use Python 3.12 and PyTorch. All of them share one environment in the .venv folder. Create it once from this folder, using PowerShell on Windows:
+V17 to V36 use Python 3.12 and PyTorch. All of them share one environment in the .venv folder. Create it once from this folder, using PowerShell on Windows:
 
     python -m venv .venv
     .\.venv\Scripts\python.exe -m pip install -r v35\requirements.txt
@@ -43,7 +44,7 @@ Then test any lesson from its own folder:
     cd v35
     ..\.venv\Scripts\python.exe test.py
 
-V26 to V35 also have a live workbench for training and chat. On Windows, double-click **Start.cmd** in the lesson's folder.
+V26 to V36 also have a live workbench for training and chat. On Windows, double-click **Start.cmd** in the lesson's folder.
 
 ## What to expect
 

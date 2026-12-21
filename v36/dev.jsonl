@@ -1,0 +1,210 @@
+{"type": "recall", "instruction": "What is the capital of France?", "answer": "Paris is the capital of France."}
+{"type": "recall", "instruction": "What is the capital of Japan?", "answer": "Tokyo is the capital of Japan."}
+{"type": "recall", "instruction": "What is the capital of Italy?", "answer": "Rome is the capital of Italy."}
+{"type": "recall", "instruction": "What is the capital of India?", "answer": "New Delhi is the capital of India."}
+{"type": "recall", "instruction": "What is the capital of Spain?", "answer": "Madrid is the capital of Spain."}
+{"type": "recall", "instruction": "What is the capital of Canada?", "answer": "Ottawa is the capital of Canada."}
+{"type": "recall", "instruction": "What is the capital of Egypt?", "answer": "Cairo is the capital of Egypt."}
+{"type": "recall", "instruction": "What is the capital of Kenya?", "answer": "Nairobi is the capital of Kenya."}
+{"type": "recall", "instruction": "What do roots absorb?", "answer": "Roots absorb water and minerals from the soil."}
+{"type": "recall", "instruction": "Why does ice melt?", "answer": "Ice melts when it absorbs enough heat."}
+{"type": "recall", "instruction": "What is the Moon?", "answer": "The Moon is a natural satellite of Earth."}
+{"type": "recall", "instruction": "What is the Sun?", "answer": "The Sun is a star."}
+{"type": "recall", "instruction": "What do bees collect?", "answer": "Bees collect nectar and pollen."}
+{"type": "recall", "instruction": "Where does the Sun rise?", "answer": "The Sun rises in the east."}
+{"type": "recall", "instruction": "What is a triangle?", "answer": "A triangle has three straight sides."}
+{"type": "recall", "instruction": "How many days are in a week?", "answer": "There are seven days in a week."}
+{"type": "recall", "instruction": "What is a seed?", "answer": "A seed contains a young plant."}
+{"type": "recall", "instruction": "What is rain?", "answer": "Rain is water that falls from clouds."}
+{"type": "familiar", "instruction": "Maya has a red book. What color is the book?", "answer": "red."}
+{"type": "familiar", "instruction": "Maya has an orange boat. What color is Maya's boat?", "answer": "orange."}
+{"type": "familiar", "instruction": "Sam has a red bicycle. Who has the bicycle?", "answer": "Sam."}
+{"type": "familiar", "instruction": "Ava has a blue kite. What color is the kite?", "answer": "blue."}
+{"type": "familiar", "instruction": "Eli has a yellow kite. What color is Eli's kite?", "answer": "yellow."}
+{"type": "familiar", "instruction": "Nora has a green boat. Who has the boat?", "answer": "Nora."}
+{"type": "familiar", "instruction": "David has a yellow ball. What color is the ball?", "answer": "yellow."}
+{"type": "familiar", "instruction": "John has a green scarf. What color is John's scarf?", "answer": "green."}
+{"type": "familiar", "instruction": "Lina has a purple scarf. Who has the scarf?", "answer": "Lina."}
+{"type": "familiar", "instruction": "Noor has an orange book. What color is the book?", "answer": "orange."}
+{"type": "familiar", "instruction": "Maya has a blue scarf. What color is Maya's scarf?", "answer": "blue."}
+{"type": "familiar", "instruction": "Leo has a green book. Who has the book?", "answer": "Leo."}
+{"type": "familiar", "instruction": "Sam has a purple book. What color is the book?", "answer": "purple."}
+{"type": "familiar", "instruction": "Ava has a green bicycle. What color is Ava's bicycle?", "answer": "green."}
+{"type": "familiar", "instruction": "Eli has a purple bicycle. Who has the bicycle?", "answer": "Eli."}
+{"type": "familiar", "instruction": "Nora has an orange kite. What color is the kite?", "answer": "orange."}
+{"type": "familiar", "instruction": "David has a purple boat. What color is David's boat?", "answer": "purple."}
+{"type": "familiar", "instruction": "John has an orange ball. Who has the ball?", "answer": "John."}
+{"type": "familiar", "instruction": "Noor has a red kite. What color is the kite?", "answer": "red."}
+{"type": "familiar", "instruction": "Maya has a purple ball. What color is Maya's ball?", "answer": "purple."}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "blue.", "history": [["Noor has a blue bicycle. Who has the bicycle?", "Noor."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "yellow.", "history": [["Lina has a yellow book. Who has the book?", "Lina."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "blue.", "history": [["John has a blue book. Who has the book?", "John."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "red.", "history": [["David has a red scarf. Who has the scarf?", "David."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "blue.", "history": [["Nora has a blue ball. Who has the ball?", "Nora."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "red.", "history": [["Eli has a red boat. Who has the boat?", "Eli."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "orange.", "history": [["Sam has an orange scarf. Who has the scarf?", "Sam."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "yellow.", "history": [["Leo has a yellow scarf. Who has the scarf?", "Leo."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "purple.", "history": [["Maya has a purple ball. Who has the ball?", "Maya."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "red.", "history": [["Noor has a red kite. Who has the kite?", "Noor."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "orange.", "history": [["John has an orange ball. Who has the ball?", "John."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "purple.", "history": [["David has a purple boat. Who has the boat?", "David."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "orange.", "history": [["Nora has an orange kite. Who has the kite?", "Nora."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "purple.", "history": [["Eli has a purple bicycle. Who has the bicycle?", "Eli."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "green.", "history": [["Ava has a green bicycle. Who has the bicycle?", "Ava."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "purple.", "history": [["Sam has a purple book. Who has the book?", "Sam."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "green.", "history": [["Leo has a green book. Who has the book?", "Leo."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "blue.", "history": [["Maya has a blue scarf. Who has the scarf?", "Maya."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "orange.", "history": [["Noor has an orange book. Who has the book?", "Noor."]]}
+{"type": "follow-up", "instruction": "What color is it?", "answer": "purple.", "history": [["Lina has a purple scarf. Who has the scarf?", "Lina."]]}
+{"type": "reworded-capital", "instruction": "Name the capital of France.", "answer": "Paris is the capital of France."}
+{"type": "reworded-capital", "instruction": "Name the capital of Japan.", "answer": "Tokyo is the capital of Japan."}
+{"type": "reworded-capital", "instruction": "Name the capital of Italy.", "answer": "Rome is the capital of Italy."}
+{"type": "reworded-capital", "instruction": "Name the capital of India.", "answer": "New Delhi is the capital of India."}
+{"type": "reworded-capital", "instruction": "Name the capital of Spain.", "answer": "Madrid is the capital of Spain."}
+{"type": "reworded-capital", "instruction": "Name the capital of Canada.", "answer": "Ottawa is the capital of Canada."}
+{"type": "reworded-capital", "instruction": "Name the capital of Egypt.", "answer": "Cairo is the capital of Egypt."}
+{"type": "reworded-capital", "instruction": "Name the capital of Kenya.", "answer": "Nairobi is the capital of Kenya."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of France?", "answer": "Paris is the capital of France."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Japan?", "answer": "Tokyo is the capital of Japan."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Italy?", "answer": "Rome is the capital of Italy."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of India?", "answer": "New Delhi is the capital of India."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Spain?", "answer": "Madrid is the capital of Spain."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Canada?", "answer": "Ottawa is the capital of Canada."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Egypt?", "answer": "Cairo is the capital of Egypt."}
+{"type": "reworded-capital", "instruction": "Which city is the capital of Kenya?", "answer": "Nairobi is the capital of Kenya."}
+{"type": "reworded-capital", "instruction": "What is France's capital?", "answer": "Paris is the capital of France."}
+{"type": "reworded-capital", "instruction": "What is Japan's capital?", "answer": "Tokyo is the capital of Japan."}
+{"type": "reworded-capital", "instruction": "What is Italy's capital?", "answer": "Rome is the capital of Italy."}
+{"type": "reworded-capital", "instruction": "What is India's capital?", "answer": "New Delhi is the capital of India."}
+{"type": "reworded-capital", "instruction": "What is Spain's capital?", "answer": "Madrid is the capital of Spain."}
+{"type": "reworded-capital", "instruction": "What is Canada's capital?", "answer": "Ottawa is the capital of Canada."}
+{"type": "reworded-capital", "instruction": "What is Egypt's capital?", "answer": "Cairo is the capital of Egypt."}
+{"type": "reworded-capital", "instruction": "What is Kenya's capital?", "answer": "Nairobi is the capital of Kenya."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of France.", "answer": "Paris is the capital of France."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Japan.", "answer": "Tokyo is the capital of Japan."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Italy.", "answer": "Rome is the capital of Italy."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of India.", "answer": "New Delhi is the capital of India."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Spain.", "answer": "Madrid is the capital of Spain."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Canada.", "answer": "Ottawa is the capital of Canada."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Egypt.", "answer": "Cairo is the capital of Egypt."}
+{"type": "reworded-capital", "instruction": "Tell me the capital of Kenya.", "answer": "Nairobi is the capital of Kenya."}
+{"type": "reworded-fact", "instruction": "Nora has a green boat. Tell me the color of the boat.", "answer": "green."}
+{"type": "reworded-fact", "instruction": "Lina has a purple scarf. Which color is Lina's scarf?", "answer": "purple."}
+{"type": "reworded-fact", "instruction": "Leo has a green book. Whose book is it?", "answer": "Leo."}
+{"type": "reworded-fact", "instruction": "Eli has a purple bicycle. Name the owner of the bicycle.", "answer": "Eli."}
+{"type": "reworded-fact", "instruction": "John has an orange ball. Tell me the color of the ball.", "answer": "orange."}
+{"type": "reworded-fact", "instruction": "Leo has a yellow scarf. Which color is Leo's scarf?", "answer": "yellow."}
+{"type": "reworded-fact", "instruction": "Nora has a blue ball. Whose ball is it?", "answer": "Nora."}
+{"type": "reworded-fact", "instruction": "Lina has a yellow book. Name the owner of the book.", "answer": "Lina."}
+{"type": "reworded-fact", "instruction": "Maya has an orange boat. Tell me the color of the boat.", "answer": "orange."}
+{"type": "reworded-fact", "instruction": "Eli has a yellow kite. Which color is Eli's kite?", "answer": "yellow."}
+{"type": "reworded-fact", "instruction": "John has a green scarf. Whose scarf is it?", "answer": "John."}
+{"type": "reworded-fact", "instruction": "Maya has a blue scarf. Name the owner of the scarf.", "answer": "Maya."}
+{"type": "reworded-fact", "instruction": "Ava has a green bicycle. Tell me the color of the bicycle.", "answer": "green."}
+{"type": "reworded-fact", "instruction": "David has a purple boat. Which color is David's boat?", "answer": "purple."}
+{"type": "reworded-fact", "instruction": "Maya has a purple ball. Whose ball is it?", "answer": "Maya."}
+{"type": "reworded-fact", "instruction": "Eli has a red boat. Name the owner of the boat.", "answer": "Eli."}
+{"type": "reworded-fact", "instruction": "John has a blue book. Tell me the color of the book.", "answer": "blue."}
+{"type": "reworded-fact", "instruction": "Maya has a red book. Which color is Maya's book?", "answer": "red."}
+{"type": "reworded-fact", "instruction": "Ava has a blue kite. Whose kite is it?", "answer": "Ava."}
+{"type": "reworded-fact", "instruction": "David has a yellow ball. Name the owner of the ball.", "answer": "David."}
+{"type": "new-name", "instruction": "Priya has a green boat. Who has the boat?", "answer": "Priya."}
+{"type": "new-name", "instruction": "Omar has a purple scarf. Who has the scarf?", "answer": "Omar."}
+{"type": "new-name", "instruction": "Chen has a green book. Who has the book?", "answer": "Chen."}
+{"type": "new-name", "instruction": "Rosa has a purple bicycle. Who has the bicycle?", "answer": "Rosa."}
+{"type": "new-name", "instruction": "Ivan has an orange ball. Who has the ball?", "answer": "Ivan."}
+{"type": "new-name", "instruction": "Tara has a yellow scarf. Who has the scarf?", "answer": "Tara."}
+{"type": "new-name", "instruction": "Ben has a blue ball. Who has the ball?", "answer": "Ben."}
+{"type": "new-name", "instruction": "Zoe has a yellow book. Who has the book?", "answer": "Zoe."}
+{"type": "new-name", "instruction": "Kofi has an orange boat. Who has the boat?", "answer": "Kofi."}
+{"type": "new-name", "instruction": "Mina has a yellow kite. Who has the kite?", "answer": "Mina."}
+{"type": "new-name", "instruction": "Priya has a green scarf. Who has the scarf?", "answer": "Priya."}
+{"type": "new-name", "instruction": "Omar has a blue scarf. Who has the scarf?", "answer": "Omar."}
+{"type": "new-name", "instruction": "Chen has a green bicycle. Who has the bicycle?", "answer": "Chen."}
+{"type": "new-name", "instruction": "Rosa has a purple boat. Who has the boat?", "answer": "Rosa."}
+{"type": "new-name", "instruction": "Ivan has a purple ball. Who has the ball?", "answer": "Ivan."}
+{"type": "new-name", "instruction": "Tara has a red boat. Who has the boat?", "answer": "Tara."}
+{"type": "new-name", "instruction": "Ben has a blue book. Who has the book?", "answer": "Ben."}
+{"type": "new-name", "instruction": "Zoe has a red book. Who has the book?", "answer": "Zoe."}
+{"type": "new-name", "instruction": "Kofi has a blue kite. Who has the kite?", "answer": "Kofi."}
+{"type": "new-name", "instruction": "Mina has a yellow ball. Who has the ball?", "answer": "Mina."}
+{"type": "new-color", "instruction": "Nora has a silver boat. What color is Nora's boat?", "answer": "silver."}
+{"type": "new-color", "instruction": "Lina has a pink scarf. What color is the scarf?", "answer": "pink."}
+{"type": "new-color", "instruction": "Leo has a black book. What color is Leo's book?", "answer": "black."}
+{"type": "new-color", "instruction": "Eli has a white bicycle. What color is the bicycle?", "answer": "white."}
+{"type": "new-color", "instruction": "John has a brown ball. What color is John's ball?", "answer": "brown."}
+{"type": "new-color", "instruction": "Leo has a silver scarf. What color is the scarf?", "answer": "silver."}
+{"type": "new-color", "instruction": "Nora has a pink ball. What color is Nora's ball?", "answer": "pink."}
+{"type": "new-color", "instruction": "Lina has a black book. What color is the book?", "answer": "black."}
+{"type": "new-color", "instruction": "Maya has a white boat. What color is Maya's boat?", "answer": "white."}
+{"type": "new-color", "instruction": "Eli has a brown kite. What color is the kite?", "answer": "brown."}
+{"type": "new-color", "instruction": "John has a silver scarf. What color is John's scarf?", "answer": "silver."}
+{"type": "new-color", "instruction": "Maya has a pink scarf. What color is the scarf?", "answer": "pink."}
+{"type": "new-color", "instruction": "Ava has a black bicycle. What color is Ava's bicycle?", "answer": "black."}
+{"type": "new-color", "instruction": "David has a white boat. What color is the boat?", "answer": "white."}
+{"type": "new-color", "instruction": "Maya has a brown ball. What color is Maya's ball?", "answer": "brown."}
+{"type": "new-color", "instruction": "Eli has a silver boat. What color is the boat?", "answer": "silver."}
+{"type": "new-color", "instruction": "John has a pink book. What color is John's book?", "answer": "pink."}
+{"type": "new-color", "instruction": "Maya has a black book. What color is the book?", "answer": "black."}
+{"type": "new-color", "instruction": "Ava has a white kite. What color is Ava's kite?", "answer": "white."}
+{"type": "new-color", "instruction": "David has a brown ball. What color is the ball?", "answer": "brown."}
+{"type": "new-object", "instruction": "Nora has a green lamp. Who has the lamp?", "answer": "Nora."}
+{"type": "new-object", "instruction": "Lina has a purple drum. What color is the drum?", "answer": "purple."}
+{"type": "new-object", "instruction": "Leo has a green hat. Who has the hat?", "answer": "Leo."}
+{"type": "new-object", "instruction": "Eli has a purple cup. What color is the cup?", "answer": "purple."}
+{"type": "new-object", "instruction": "John has an orange robot. Who has the robot?", "answer": "John."}
+{"type": "new-object", "instruction": "Leo has a yellow lamp. What color is the lamp?", "answer": "yellow."}
+{"type": "new-object", "instruction": "Nora has a blue drum. Who has the drum?", "answer": "Nora."}
+{"type": "new-object", "instruction": "Lina has a yellow hat. What color is the hat?", "answer": "yellow."}
+{"type": "new-object", "instruction": "Maya has an orange cup. Who has the cup?", "answer": "Maya."}
+{"type": "new-object", "instruction": "Eli has a yellow robot. What color is the robot?", "answer": "yellow."}
+{"type": "new-object", "instruction": "John has a green lamp. Who has the lamp?", "answer": "John."}
+{"type": "new-object", "instruction": "Maya has a blue drum. What color is the drum?", "answer": "blue."}
+{"type": "new-object", "instruction": "Ava has a green hat. Who has the hat?", "answer": "Ava."}
+{"type": "new-object", "instruction": "David has a purple cup. What color is the cup?", "answer": "purple."}
+{"type": "new-object", "instruction": "Maya has a purple robot. Who has the robot?", "answer": "Maya."}
+{"type": "new-object", "instruction": "Eli has a red lamp. What color is the lamp?", "answer": "red."}
+{"type": "new-object", "instruction": "John has a blue drum. Who has the drum?", "answer": "John."}
+{"type": "new-object", "instruction": "Maya has a red hat. What color is the hat?", "answer": "red."}
+{"type": "new-object", "instruction": "Ava has a blue cup. Who has the cup?", "answer": "Ava."}
+{"type": "new-object", "instruction": "David has a yellow robot. What color is the robot?", "answer": "yellow."}
+{"type": "two-facts", "instruction": "Maya has a red book. John has a blue book. What color is Maya's book?", "answer": "red."}
+{"type": "two-facts", "instruction": "David has a yellow ball. Nora has a blue ball. What color is Nora's ball?", "answer": "blue."}
+{"type": "two-facts", "instruction": "Sam has a red bicycle. Lina has a purple scarf. What color is the bicycle?", "answer": "red."}
+{"type": "two-facts", "instruction": "Ava has a blue kite. Leo has a green book. What color is the book?", "answer": "green."}
+{"type": "two-facts", "instruction": "Eli has a yellow kite. Sam has a purple book. Who has the kite?", "answer": "Eli."}
+{"type": "two-facts", "instruction": "Maya has a blue scarf. Leo has a yellow scarf. What color is Leo's scarf?", "answer": "yellow."}
+{"type": "two-facts", "instruction": "Leo has a yellow scarf. David has a red scarf. What color is Leo's scarf?", "answer": "yellow."}
+{"type": "two-facts", "instruction": "Lina has a purple scarf. Leo has a green book. What color is the book?", "answer": "green."}
+{"type": "two-facts", "instruction": "Noor has an orange book. David has a red scarf. What color is the book?", "answer": "orange."}
+{"type": "two-facts", "instruction": "Leo has a green book. Sam has an orange scarf. Who has the scarf?", "answer": "Sam."}
+{"type": "two-facts", "instruction": "Ava has a blue kite. Eli has a yellow kite. What color is Ava's kite?", "answer": "blue."}
+{"type": "two-facts", "instruction": "Lina has a purple scarf. Sam has an orange scarf. What color is Sam's scarf?", "answer": "orange."}
+{"type": "two-facts", "instruction": "John has an orange ball. Noor has a red kite. What color is the ball?", "answer": "orange."}
+{"type": "two-facts", "instruction": "Maya has a purple ball. Lina has a yellow book. What color is the book?", "answer": "yellow."}
+{"type": "two-facts", "instruction": "David has a red scarf. John has a blue book. Who has the scarf?", "answer": "David."}
+{"type": "two-facts", "instruction": "Ava has a green bicycle. Eli has a purple bicycle. What color is Eli's bicycle?", "answer": "purple."}
+{"type": "two-facts", "instruction": "Maya has an orange boat. Nora has a green boat. What color is Maya's boat?", "answer": "orange."}
+{"type": "two-facts", "instruction": "Sam has a red bicycle. John has a blue book. What color is the book?", "answer": "blue."}
+{"type": "two-facts", "instruction": "Ava has a blue kite. Lina has a yellow book. What color is the kite?", "answer": "blue."}
+{"type": "two-facts", "instruction": "Nora has a green boat. David has a yellow ball. Who has the ball?", "answer": "David."}
+{"type": "unknown", "instruction": "Sam has a red bicycle. Who has the boat?", "answer": "unknown."}
+{"type": "unknown", "instruction": "John has a green scarf. What color is the ball?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Sam has a purple book. Who has the scarf?", "answer": "unknown."}
+{"type": "unknown", "instruction": "John has an orange ball. What color is the scarf?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Eli has a red boat. Who has the bicycle?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Noor has a blue bicycle. What color is the boat?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Eli has a yellow kite. Who has the book?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Noor has an orange book. What color is the scarf?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Eli has a purple bicycle. What color is Ava's bicycle?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Maya has a purple ball. What color is Leo's ball?", "answer": "unknown."}
+{"type": "unknown", "instruction": "David has a red scarf. What color is Lina's scarf?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Maya has an orange boat. What color is Ava's boat?", "answer": "unknown."}
+{"type": "unknown", "instruction": "David has a yellow ball. What color is Maya's ball?", "answer": "unknown."}
+{"type": "unknown", "instruction": "Leo has a green book. What color is David's book?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Brazil?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Norway?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Peru?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Ghana?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Chile?", "answer": "unknown."}
+{"type": "unknown", "instruction": "What is the capital of Poland?", "answer": "unknown."}
