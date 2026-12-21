@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kite Lab · Learn attention</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f6f5ee;color:#182f35;font:16px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:24px 4% 60px}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{border-bottom:1px solid #bdc9c4;padding-bottom:18px}b.brand{font-size:21px;letter-spacing:-1px}small,.tag{font:600 12px/1.5 monospace;letter-spacing:1px;text-transform:uppercase}.tag{color:#176658}h1{font:normal clamp(36px,5vw,58px)/1.05 Georgia;letter-spacing:-1.8px;margin:34px 0 12px}h2{font-size:20px;margin:0 0 16px}p{margin:8px 0 20px;color:#456064}section{border:1px solid #d7dfd9;background:#fffefa;border-radius:18px;padding:24px}article{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin:22px 0}.dark{background:#143c40;color:white}.dark p{color:#c0d8d4}textarea,select,button,input{font:inherit;color:inherit}textarea,select{border:1px solid #b6c6be;border-radius:9px;padding:10px;background:white}textarea{width:100%;resize:vertical;line-height:1.9}button{cursor:pointer;padding:9px 14px;background:#e8f1e8;border:1px solid transparent;border-radius:9px;font-weight:600;font-size:14px}button:hover{border-color:#237665}.primary{background:#146856;color:white}button:disabled{opacity:.5;cursor:wait}#answer{font:42px Georgia;text-transform:capitalize;color:#ffda84}#attention{margin-top:22px}.track{height:9px;border-radius:8px;background:#31575a;overflow:hidden;margin:5px 0 12px}.fill{height:100%;background:#9ee2bf;transition:width .18s}#error{color:#9f371d;font-size:14px}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:18px 0}.stat{background:#f4f5ed;padding:12px;border-radius:10px}.stat b{display:block;font:29px Georgia}.stat small{letter-spacing:0}.controls{display:flex;flex-wrap:wrap;gap:8px}.line{height:1px;background:#d7dfd9;margin:18px 0}details{margin:20px 0}summary{cursor:pointer;font-weight:600}#status{margin-bottom:0;font-size:14px}#history{font:14px/1.6 monospace;white-space:pre-wrap}.hint{font-size:14px}label{display:block;margin:12px 0 8px}a{color:#146856}@media(max-width:740px){article{grid-template-columns:1fr}.stats{grid-template-columns:1fr 1fr}section{padding:17px}textarea{font-size:14px}}
+</style>
+<main>
+<header><b class="brand">◇ Kite Lab</b><small>CPU only &nbsp; / &nbsp; 153 parameters &nbsp; / &nbsp; offline</small></header>
+<h1>What color is the kite?</h1>
+<p>Give the model three facts. Ask about one person, change a color and see whether the answer follows.</p>
+<article>
+<section><small class="tag">01 &nbsp; Input</small><h2>Write three facts</h2>
+<textarea aria-label="Three kite facts" id="facts" rows="3" spellcheck="false">Maya has a red kite.
+Leo has a green kite.
+Sam has a yellow kite.</textarea>
+<div class="hint">Use Maya, Leo, Sam, Noor, Ava or Eli once each. Colors can be red, blue, green, yellow, purple or orange.</div>
+<label for="who">What color is <select id="who"></select>’s kite?</label>
+<div class="controls"><button class="primary" id="ask">Ask model</button><button id="swap">Swap two colors</button><button id="missing">Ask about someone absent</button></div>
+<div id="error" role="alert"></div></section>
+<section class="dark"><small>02 &nbsp; Prediction</small><div class="row"><strong id="answer" aria-live="polite"></strong><span id="prob"></span></div>
+<p class="hint">The score is the model’s softmax output, not a guarantee of correctness.</p>
+<b>Attention across the facts</b><div id="attention"></div></section>
+</article>
+<section><div class="row"><div><small class="tag">03 &nbsp; Training</small><h2>Watch the model learn</h2></div><button id="reset">Reset to random weights</button></div>
+<p>Reset, then train in small steps. Each step uses one generated example. The 800 evaluation questions never update the weights.</p>
+<div class="stats"><div class="stat"><small>Steps</small><b id="steps"></b></div><div class="stat"><small>Accuracy</small><b id="acc"></b></div><div class="stat"><small>Unseen pair</small><b id="paired"></b></div><div class="stat"><small>Absent</small><b id="none"></b></div></div>
+<div class="controls"><button class="primary" data-n="100">Train +100</button><button data-n="500">Train +500</button><button data-n="2000">Train +2,000</button><button id="save">Save weights</button><button id="load">Load weights</button><input hidden type="file" accept=".json" id="file"></div>
+<p id="status" role="status"></p><div class="line"></div>
+<div id="history"></div></section>
+<details open><summary>How does this work?</summary><p>A small parser turns names and colors into numbers. It never looks up the answer. A learned query vector represents the question. A separate key vector represents each fact’s name. Their dot products determine attention. The model mixes learned color vectors and scores seven answers, including unknown.</p>
+<p>Training compares the scores with a generated answer key and nudges the three weight tables to reduce cross-entropy loss. The model never sees Maya paired with red during training. Try changing her kite to purple, or ask about an absent person. This is a structured attention model, not a general chatbot.</p></details>
+</main>
+<script src="model.js"></script>
+<script>
+const el=id=>document.getElementById(id);
+let m=Kite.init(), log=[];
+const pct=x=>(100*x).toFixed(1)+'%';
+for(const n of Kite.names)el('who').add(new Option(n,n));
+function read(){
+ const lines=el('facts').value.trim().split(/\r?\n/);
+ const facts=lines.map(line=>{
+  const match=line.trim().toLowerCase().match(/^([a-z]+) has (?:a|an) ([a-z]+) kite\.?$/);
+  if(!match) throw Error('Use the form “Maya has a red kite.” on each line.');
+  const i=Kite.names.findIndex(n=>n.toLowerCase()===match[1]), j=Kite.colors.indexOf(match[2]);
+  if(i<0||j<0||j>=6)throw Error('Choose a listed name and color.');
+  return [i,j];
+ });
+ if(facts.length!==3||new Set(facts.map(f=>f[0])).size!==3)throw Error('Use exactly three different names.');
+ return facts;
+}
+function ask(mode){
+ el('attention').replaceChildren();el('error').textContent='';el('answer').textContent='—';el('prob').textContent='';
+ try {
+  const facts=read();
+  if(mode==='swap'){
+    [facts[0][1],facts[1][1]]=[facts[1][1],facts[0][1]];
+    el('facts').value=facts.map(([n,c])=>Kite.names[n]+' has '+(c===5?'an ':'a ')+Kite.colors[c]+' kite.').join('\n');
+    el('who').selectedIndex=facts[0][0];
+  }
+  if(mode==='missing')el('who').selectedIndex=Kite.names.findIndex((_,i)=>!facts.some(f=>f[0]===i));
+  const p=Kite.predict(m,facts,el('who').selectedIndex);
+  el('answer').textContent=Kite.colors[p.answer];el('prob').textContent=pct(p.probs[p.answer])+' score';
+  p.attention.forEach((a,i)=>{
+   const label=document.createElement('div'), track=document.createElement('div'),fill=document.createElement('div');
+   label.textContent=(i===3?'No matching name':Kite.names[facts[i][0]]+' · '+Kite.colors[facts[i][1]])+'   '+pct(a);
+   track.className='track';fill.className='fill';fill.style.width=pct(a);track.append(fill);el('attention').append(label,track);
+  });
+ }catch(e){el('error').textContent=e.message}
+}
+function show(msg){
+ const v=Kite.evaluate(m);
+ el('steps').textContent=m.steps;el('acc').textContent=pct(v.accuracy);el('paired').textContent=v.hits+'/600';el('none').textContent=v.missing+'/200';
+ log.unshift('Step '+m.steps+'   ·   loss '+v.loss.toFixed(4)+'   ·   '+pct(v.accuracy));
+ el('history').textContent=log.slice(0,6).join('\n');el('status').textContent=msg;ask();
+}
+el('ask').onclick=()=>ask();el('who').onchange=()=>ask();el('facts').oninput=()=>ask();
+for(const mode of ['swap','missing'])el(mode).onclick=()=>ask(mode);
+el('reset').onclick=()=>{m=Kite.init();log=[];show('Random starting weights. The initial guess may be wrong.')};
+document.querySelectorAll('[data-n]').forEach(b=>b.onclick=()=>{Kite.train(m,Number(b.dataset.n));show('Updated weights in this tab. Save them to keep this run.')});
+el('save').onclick=()=>{
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({format:'kite-v1',...m})],{type:'application/json'}));
+ a.download='kite-'+m.steps+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+};
+el('load').onclick=()=>el('file').click();
+el('file').onchange=async()=>{
+ const file=el('file').files[0]; if(!file)return;
+ try{if(file.size>100000)throw Error('Too large');m=Kite.restore(JSON.parse(await file.text()));log=[];show('Loaded '+file.name)}
+ catch{el('status').textContent='Invalid checkpoint. Your current weights are unchanged.'}el('file').value='';
+};
+Kite.train(m,2000);show('Trained locally from random weights on opening. Reset to see the same starting point.');
+</script></html>
+
