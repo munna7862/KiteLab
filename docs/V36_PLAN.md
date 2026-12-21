@@ -1,6 +1,8 @@
 # V36 plan: Measuring what the model really learned
 
-Status: draft, not started. Written 2026-12-21.
+Status: done on 2026-12-21. Results are in [v36/README.md](../v36/README.md). The plan below is kept as written, except for this note.
+
+What changed along the way: the questions and grading rules were drafted by Claude instead of by hand, and the set grew to ten question types with 210 dev and 210 final questions. The suggested abstain answer and grading rules were used. Training took about 14 minutes in total, because the machine ran four single-threaded runs at a time.
 
 ## Goal
 
