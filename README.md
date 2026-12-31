@@ -86,3 +86,7 @@ The first command overwrites checkpoint.json with the reproducible 2,000-step mo
 ## Next experiment
 
 Change the number of training steps in the browser, then compare the missing-name score to the unseen-pair score. Which is learned first? Try changing the learning rate in model.js on a new Git branch. Run train.js before test.js, and keep the original checkpoint in Git so you can return to it.
+
+## License
+
+[MIT](LICENSE)
